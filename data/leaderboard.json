@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T23:08:29.463Z",
+  "updatedAt": "2026-12-12T21:53:50.663Z",
   "totals": {
-    "views": 22917778,
-    "likes": 219689,
-    "posts": 87381,
-    "users": 20679
+    "views": 22925419,
+    "likes": 219828,
+    "posts": 87420,
+    "users": 20682
   },
   "users": [
     {
@@ -167,16 +167,16 @@
       "id": "1582631799028490240",
       "name": "Ink Daily",
       "handle": "InkDailyTK",
-      "followers": 47657,
+      "followers": 47502,
       "avatar": "https://pbs.twimg.com/profile_images/2052413275728650241/xTCL_8rc_normal.jpg",
-      "views": 366933,
-      "likes": 3340,
-      "posts": 103,
-      "mentions": 103,
+      "views": 368158,
+      "likes": 3354,
+      "posts": 104,
+      "mentions": 104,
       "cashtag": 0,
-      "keyword": 103,
+      "keyword": 104,
       "firstPost": "Sat Nov 29 09:36:58 +0000 2025",
-      "lastPost": "Wed Nov 18 16:03:56 +0000 2026",
+      "lastPost": "Fri Dec 11 05:03:32 +0000 2026",
       "topPosts": [
         {
           "text": "NADO Season 1 — read this carefully.\n\nIn Season 0, multiple tools claimed copy-trading and volume farming on @nadoHQ to earn points.\n\nBut in the fine print, Season 1 rewards are tied to organic trading activity.\n\nStay tuned — we’ll break down what NADO’s next move could be. https://t.co/aXf4kwlBxk",
@@ -1515,16 +1515,16 @@
       "id": "1818284494304243712",
       "name": "Snatch | INK-SIDE",
       "handle": "0x_snatch",
-      "followers": 4574,
-      "avatar": "https://pbs.twimg.com/profile_images/2127109342130266112/02btMoh5_normal.jpg",
-      "views": 118220,
-      "likes": 1915,
-      "posts": 290,
-      "mentions": 290,
+      "followers": 4552,
+      "avatar": "https://pbs.twimg.com/profile_images/2130510996145868800/XTeCAZfQ_normal.jpg",
+      "views": 118369,
+      "likes": 1917,
+      "posts": 292,
+      "mentions": 292,
       "cashtag": 3,
-      "keyword": 290,
+      "keyword": 292,
       "firstPost": "Mon Dec 01 10:51:08 +0000 2025",
-      "lastPost": "Tue Dec 01 03:04:49 +0000 2026",
+      "lastPost": "Fri Dec 11 13:04:11 +0000 2026",
       "topPosts": [
         {
           "text": "BTC ripped $64.7k → $69.3k on Aug 19 \nPerp DEXes printed together\n\nCombined daily volume $5.28B → $9.34B (+77%)\n\n@nadoHQ +605% (7x, actually insane) \n@arcus_xyz +280% \n@variational_io +137% \n@risextrade +122% \n@extendedapp +102% \n@TxFlow_L1 +91% \n@hibachi_xyz +73% \n@perpltrade +68% \n@pacifica_fi +59% \n@OndoPerps +43% \n@grvt_io +11%\n\nVolume spikes track where the vol was, not which chain you're on. The real tell is that in the same tape one venue did 7x and another actually shrank.\n\nAll 12 pulled straight from venue APIs and cross-checked against CoinGecko, normalized to 1-side \n\nToday BTC's at $71.9k, so this is still running.\n\ncheck below video",
@@ -1567,16 +1567,16 @@
       "id": "2902496236",
       "name": "Ink Hub 🫟",
       "handle": "InkHubHQ_",
-      "followers": 5494,
+      "followers": 5496,
       "avatar": "https://pbs.twimg.com/profile_images/2026143597612167169/eybcoKn6_normal.jpg",
-      "views": 117032,
-      "likes": 2318,
-      "posts": 159,
-      "mentions": 159,
+      "views": 117149,
+      "likes": 2319,
+      "posts": 161,
+      "mentions": 161,
       "cashtag": 0,
-      "keyword": 159,
+      "keyword": 161,
       "firstPost": "Thu Mar 26 17:35:07 +0000 2026",
-      "lastPost": "Thu Dec 10 23:03:00 +0000 2026",
+      "lastPost": "Fri Dec 11 15:58:41 +0000 2026",
       "topPosts": [
         {
           "text": "Top 10 Protocols on Ink by TVL\n\nTydro and Veda miles ahead. Mid-tier filling out as the chain scales. Lending and yield leading the depth.\n\n1.@tydrohq: $245.79M\n\n2.@veda_labs: $225.08M\n\n3.@nadoHQ: $55.36M\n\n4.@VelodromeFi: $18.13M\n\n5.@Securitize: $10.96M\n\n6.@vfat_io: $853K\n\n7.@inkyswap: $588K\n\n8.@CurveFinance: $303K\n\n9.@spreads_fi: $190K\n\n10.@DYORSWAPDEX: $129K",
@@ -3682,6 +3682,58 @@
       ]
     },
     {
+      "id": "1281152318847832064",
+      "name": "Jack (study nado arc)",
+      "handle": "Jackisnotinabox",
+      "followers": 5501,
+      "avatar": "https://pbs.twimg.com/profile_images/2100952257005289472/cXVc8vnr_normal.jpg",
+      "views": 51267,
+      "likes": 962,
+      "posts": 152,
+      "mentions": 152,
+      "cashtag": 0,
+      "keyword": 152,
+      "firstPost": "Fri Nov 21 11:22:26 +0000 2025",
+      "lastPost": "Fri Dec 11 06:23:53 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Great to see a lot of new faces on ink today\n\nWould recommend checking out @nadoHQ and @tydrohq for exposuremaxxing",
+          "id": "2091542257807892618",
+          "url": "https://x.com/Jackisnotinabox/status/2091542257807892618",
+          "views": 7519,
+          "likes": 144
+        },
+        {
+          "text": "phase 2 ready @nadoHQ https://t.co/ASaA04lVJb",
+          "id": "2115342816637603952",
+          "url": "https://x.com/Jackisnotinabox/status/2115342816637603952",
+          "views": 5511,
+          "likes": 71
+        },
+        {
+          "text": "I haven't been this excited for a product(s) in a long time\n\nIts time to start sharing what @nadoHQ has been cooking",
+          "id": "2115691548612698124",
+          "url": "https://x.com/Jackisnotinabox/status/2115691548612698124",
+          "views": 3911,
+          "likes": 104
+        },
+        {
+          "text": "The Nado PRIME early access waitlist is live. \n\nIf you make it into the top 100 for launch you'll be the first to trade on Nado's OTC venue, with 0% fees and deep liquidity. \n\nThere is a 25% bonus to your score if the @nadoHQ account follows you (please don't send me feet pics as bribes).",
+          "id": "2123073987748253989",
+          "url": "https://x.com/Jackisnotinabox/status/2123073987748253989",
+          "views": 3412,
+          "likes": 54
+        },
+        {
+          "text": "$PENG Q3 earnings in 2 days, don't worry about market open/close, position accordingly on @nadoHQ.\n\nhttps://t.co/2C75x1mqGd",
+          "id": "2074025924014862373",
+          "url": "https://x.com/Jackisnotinabox/status/2074025924014862373",
+          "views": 3231,
+          "likes": 26
+        }
+      ]
+    },
+    {
       "id": "713081498283413504",
       "name": "giveno",
       "handle": "givenoxbt",
@@ -3813,58 +3865,6 @@
           "url": "https://x.com/Web3Eden01/status/2075181244653125965",
           "views": 533,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1281152318847832064",
-      "name": "Jack (study nado arc)",
-      "handle": "Jackisnotinabox",
-      "followers": 5492,
-      "avatar": "https://pbs.twimg.com/profile_images/2100952257005289472/cXVc8vnr_normal.jpg",
-      "views": 48717,
-      "likes": 892,
-      "posts": 151,
-      "mentions": 151,
-      "cashtag": 0,
-      "keyword": 151,
-      "firstPost": "Fri Nov 21 11:22:26 +0000 2025",
-      "lastPost": "Wed Dec 09 14:16:40 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Great to see a lot of new faces on ink today\n\nWould recommend checking out @nadoHQ and @tydrohq for exposuremaxxing",
-          "id": "2091542257807892618",
-          "url": "https://x.com/Jackisnotinabox/status/2091542257807892618",
-          "views": 7519,
-          "likes": 144
-        },
-        {
-          "text": "phase 2 ready @nadoHQ https://t.co/ASaA04lVJb",
-          "id": "2115342816637603952",
-          "url": "https://x.com/Jackisnotinabox/status/2115342816637603952",
-          "views": 5511,
-          "likes": 71
-        },
-        {
-          "text": "I haven't been this excited for a product(s) in a long time\n\nIts time to start sharing what @nadoHQ has been cooking",
-          "id": "2115691548612698124",
-          "url": "https://x.com/Jackisnotinabox/status/2115691548612698124",
-          "views": 3911,
-          "likes": 104
-        },
-        {
-          "text": "The Nado PRIME early access waitlist is live. \n\nIf you make it into the top 100 for launch you'll be the first to trade on Nado's OTC venue, with 0% fees and deep liquidity. \n\nThere is a 25% bonus to your score if the @nadoHQ account follows you (please don't send me feet pics as bribes).",
-          "id": "2123073987748253989",
-          "url": "https://x.com/Jackisnotinabox/status/2123073987748253989",
-          "views": 3412,
-          "likes": 54
-        },
-        {
-          "text": "$PENG Q3 earnings in 2 days, don't worry about market open/close, position accordingly on @nadoHQ.\n\nhttps://t.co/2C75x1mqGd",
-          "id": "2074025924014862373",
-          "url": "https://x.com/Jackisnotinabox/status/2074025924014862373",
-          "views": 3231,
-          "likes": 26
         }
       ]
     },
@@ -4541,6 +4541,58 @@
       ]
     },
     {
+      "id": "1674650641",
+      "name": "hol_0x",
+      "handle": "hol_0x_",
+      "followers": 2002,
+      "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg",
+      "views": 41060,
+      "likes": 750,
+      "posts": 163,
+      "mentions": 163,
+      "cashtag": 0,
+      "keyword": 163,
+      "firstPost": "Sat Nov 07 10:00:03 +0000 2026",
+      "lastPost": "Fri Dec 11 23:03:03 +0000 2026",
+      "topPosts": [
+        {
+          "text": "My FDV guesses for perp DEXs with no token yet, updated:\n\n$2B+: @variational_io\n$1B+: @nadoHQ, @QFEX\n$500M: @arcus_xyz, RISEx, @pacifica_fi ↑\n$300M: @extendedapp, TxFlow, @popdex_ ↑\n$150M: Decibel, BULK, Hibachi, Perpl\n\nTwo moves since Tuesday. PopDEX did $3.83B in 30 days, 9x the month before. Pacifica's $11.2B month is as big as Nado's.\n\nExtended stays at $300M, even though pre-market trades near $243M and Polymarket gives 72% to under $300M. Which one am I wrong about?",
+          "id": "2119006959365972355",
+          "url": "https://x.com/hol_0x_/status/2119006959365972355",
+          "views": 4415,
+          "likes": 61
+        },
+        {
+          "text": "2027 is set to be one of the biggest years for perp DEX tokens\n\nPolymarket odds of a token by the end of 2027:\nPacifica (@pacifica_fi) 70%\nReya 68%\nDecibel 64%\nHibachi 57%\nPerpl 43%\n\nNo 2027 odds yet for Grvt (@grvt_io), QFEX (@QFEX), Nado (@nadoHQ), Antarctic (@Antarctic_EX), PopDEX (@popdex_), Arcus (@arcus_xyz), RISEx (@risextrade), TxFlow (@TxFlow_L1), BULK, Ostium or Vest.\n\nWhich launch are you waiting for?",
+          "id": "2126934190356635988",
+          "url": "https://x.com/hol_0x_/status/2126934190356635988",
+          "views": 2154,
+          "likes": 31
+        },
+        {
+          "text": "You can only farm 3 of these perp DEXs before their TGEs. Reply with numbers.\n\n1 Variational (@variational_io)\n2 Grvt (@grvt_io)\n3 QFEX (@QFEX)\n4 Nado (@nadoHQ)\n5 Pacifica (@pacifica_fi)\n6 Antarctic (@Antarctic_EX)\n7 PopDEX (@popdex_)\n8 Arcus (@arcus_xyz)\n9 RISEx (@risextrade)\n10 TxFlow (@TxFlow_L1)\n11 Hibachi\n12 Ostium\n13 BULK\n14 Decibel\n15 Perpl\n16 Vest\n\nThree numbers is enough, no need to explain.",
+          "id": "2127100278818189499",
+          "url": "https://x.com/hol_0x_/status/2127100278818189499",
+          "views": 2149,
+          "likes": 32
+        },
+        {
+          "text": "My FDV guesses for perp DEXs with no token yet, v5. 4 moved since last week and 6 are new.\n\n$2B+: Variational (@variational_io)\n$1B+: Grvt (@grvt_io), QFEX (@QFEX)\n$500M: Antarctic (@Antarctic_EX), Nado (@nadoHQ) ↓, Pacifica (@pacifica_fi), PopDEX (@popdex_) ↑, Arcus (@arcus_xyz)\n$300M: AZverse, TxFlow (@TxFlow_L1), RISEx (@risextrade) ↓, Vest\n$150M: Upscale, Extended (@extendedapp) ↓, BULK, Decibel, Perpl, Hibachi, Ostium\n\nExtended went down because its pre-market sits at $164M a day before TGE. PopDEX went up after its 30-day volume grew from $3.8B to $9.2B.\n\nGuesses, not advice. Who's in the wrong row?",
+          "id": "2126979489515098525",
+          "url": "https://x.com/hol_0x_/status/2126979489515098525",
+          "views": 1556,
+          "likes": 24
+        },
+        {
+          "text": "Perp DEX tiers by 30-day volume. Hyperliquid is bigger than the next 6 combined.\n\n$50B+: @HyperliquidX $257B, @Lighter_xyz $76.6B, @variational_io $66.4B\n$20-50B: @Aster_DEX $47.9B, @GMX_IO $24.1B\n$10-20B: @edgeX_exchange, Veranta, @grvt_io, @Antarctic_EX, @pacifica_fi, @nadoHQ, @QFEX, AZverse\n$5-10B: Arcus, @OfficialApeXdex, Ondo, @extendedapp, SoSoValue, Jupiter\n<$5B: TxFlow, PopDEX, RISEx\n\nMoved up a tier vs the 30 days before: Antarctic, Nado, QFEX, Ondo.\nMoved down: Aster, edgeX, ApeX.\n\nWho jumps a tier next month?",
+          "id": "2121037830314987929",
+          "url": "https://x.com/hol_0x_/status/2121037830314987929",
+          "views": 1275,
+          "likes": 20
+        }
+      ]
+    },
+    {
       "id": "233452656",
       "name": "MEJ毛毛姐 ｜👉 火币TradFi负费率",
       "handle": "MEJ50749",
@@ -4589,58 +4641,6 @@
           "url": "https://x.com/MEJ50749/status/2087119898522845220",
           "views": 120,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1674650641",
-      "name": "hol_0x",
-      "handle": "hol_0x_",
-      "followers": 2012,
-      "avatar": "https://pbs.twimg.com/profile_images/2087156525554937856/56tqWaf7_normal.jpg",
-      "views": 39754,
-      "likes": 739,
-      "posts": 154,
-      "mentions": 154,
-      "cashtag": 0,
-      "keyword": 154,
-      "firstPost": "Sat Nov 07 10:00:03 +0000 2026",
-      "lastPost": "Thu Dec 10 16:00:02 +0000 2026",
-      "topPosts": [
-        {
-          "text": "My FDV guesses for perp DEXs with no token yet, updated:\n\n$2B+: @variational_io\n$1B+: @nadoHQ, @QFEX\n$500M: @arcus_xyz, RISEx, @pacifica_fi ↑\n$300M: @extendedapp, TxFlow, @popdex_ ↑\n$150M: Decibel, BULK, Hibachi, Perpl\n\nTwo moves since Tuesday. PopDEX did $3.83B in 30 days, 9x the month before. Pacifica's $11.2B month is as big as Nado's.\n\nExtended stays at $300M, even though pre-market trades near $243M and Polymarket gives 72% to under $300M. Which one am I wrong about?",
-          "id": "2119006959365972355",
-          "url": "https://x.com/hol_0x_/status/2119006959365972355",
-          "views": 4415,
-          "likes": 61
-        },
-        {
-          "text": "2027 is set to be one of the biggest years for perp DEX tokens\n\nPolymarket odds of a token by the end of 2027:\nPacifica (@pacifica_fi) 70%\nReya 68%\nDecibel 64%\nHibachi 57%\nPerpl 43%\n\nNo 2027 odds yet for Grvt (@grvt_io), QFEX (@QFEX), Nado (@nadoHQ), Antarctic (@Antarctic_EX), PopDEX (@popdex_), Arcus (@arcus_xyz), RISEx (@risextrade), TxFlow (@TxFlow_L1), BULK, Ostium or Vest.\n\nWhich launch are you waiting for?",
-          "id": "2126934190356635988",
-          "url": "https://x.com/hol_0x_/status/2126934190356635988",
-          "views": 2154,
-          "likes": 31
-        },
-        {
-          "text": "You can only farm 3 of these perp DEXs before their TGEs. Reply with numbers.\n\n1 Variational (@variational_io)\n2 Grvt (@grvt_io)\n3 QFEX (@QFEX)\n4 Nado (@nadoHQ)\n5 Pacifica (@pacifica_fi)\n6 Antarctic (@Antarctic_EX)\n7 PopDEX (@popdex_)\n8 Arcus (@arcus_xyz)\n9 RISEx (@risextrade)\n10 TxFlow (@TxFlow_L1)\n11 Hibachi\n12 Ostium\n13 BULK\n14 Decibel\n15 Perpl\n16 Vest\n\nThree numbers is enough, no need to explain.",
-          "id": "2127100278818189499",
-          "url": "https://x.com/hol_0x_/status/2127100278818189499",
-          "views": 2149,
-          "likes": 32
-        },
-        {
-          "text": "My FDV guesses for perp DEXs with no token yet, v5. 4 moved since last week and 6 are new.\n\n$2B+: Variational (@variational_io)\n$1B+: Grvt (@grvt_io), QFEX (@QFEX)\n$500M: Antarctic (@Antarctic_EX), Nado (@nadoHQ) ↓, Pacifica (@pacifica_fi), PopDEX (@popdex_) ↑, Arcus (@arcus_xyz)\n$300M: AZverse, TxFlow (@TxFlow_L1), RISEx (@risextrade) ↓, Vest\n$150M: Upscale, Extended (@extendedapp) ↓, BULK, Decibel, Perpl, Hibachi, Ostium\n\nExtended went down because its pre-market sits at $164M a day before TGE. PopDEX went up after its 30-day volume grew from $3.8B to $9.2B.\n\nGuesses, not advice. Who's in the wrong row?",
-          "id": "2126979489515098525",
-          "url": "https://x.com/hol_0x_/status/2126979489515098525",
-          "views": 1556,
-          "likes": 24
-        },
-        {
-          "text": "Perp DEX tiers by 30-day volume. Hyperliquid is bigger than the next 6 combined.\n\n$50B+: @HyperliquidX $257B, @Lighter_xyz $76.6B, @variational_io $66.4B\n$20-50B: @Aster_DEX $47.9B, @GMX_IO $24.1B\n$10-20B: @edgeX_exchange, Veranta, @grvt_io, @Antarctic_EX, @pacifica_fi, @nadoHQ, @QFEX, AZverse\n$5-10B: Arcus, @OfficialApeXdex, Ondo, @extendedapp, SoSoValue, Jupiter\n<$5B: TxFlow, PopDEX, RISEx\n\nMoved up a tier vs the 30 days before: Antarctic, Nado, QFEX, Ondo.\nMoved down: Aster, edgeX, ApeX.\n\nWho jumps a tier next month?",
-          "id": "2121037830314987929",
-          "url": "https://x.com/hol_0x_/status/2121037830314987929",
-          "views": 1275,
-          "likes": 20
         }
       ]
     },
@@ -4856,16 +4856,16 @@
       "id": "2254499464",
       "name": "Voyager.xyz",
       "handle": "0xEchoOnchain",
-      "followers": 642,
+      "followers": 617,
       "avatar": "https://pbs.twimg.com/profile_images/1998142431972216832/WQiS-XJ0_normal.jpg",
-      "views": 34656,
-      "likes": 471,
-      "posts": 122,
-      "mentions": 122,
+      "views": 34681,
+      "likes": 472,
+      "posts": 123,
+      "mentions": 123,
       "cashtag": 0,
-      "keyword": 122,
+      "keyword": 123,
       "firstPost": "Mon Nov 24 15:53:08 +0000 2025",
-      "lastPost": "Sat Nov 14 16:39:22 +0000 2026",
+      "lastPost": "Fri Dec 11 08:36:59 +0000 2026",
       "topPosts": [
         {
           "text": "I thought a long time about whether to comment on @nadoHQ 's decision.\nAt first, I was skeptical. Dropping the Choice without prior announcement, especially in EU time, caught many of us off guard. I even missed it live and was frustrated the next day.\nAfter thinking it through, I actually believe the Nado team handled this extremely well.\nNo pre-announcement meant:\n1-no bots camping,\n2-no influencer advantage,\n3- no whale games.\nEveryone had the same chance. You just had to be there.\nIf this had been announced early, NFTs would’ve been instantly botted. First come, first served in the worst way. Instead, it stayed fair and organic.\nFor those who minted an NFT, that’s a real jackpot.\nI ended up with points, and I’m still fine with that.\nWell thought out. Respect to the Nado team, and congrats to the minters.",
@@ -10356,16 +10356,16 @@
       "id": "1792592294941720576",
       "name": "Leo XBT",
       "handle": "LeoXBT67",
-      "followers": 1559,
+      "followers": 1610,
       "avatar": "https://pbs.twimg.com/profile_images/2104871193476206592/q0RxROTW_normal.jpg",
-      "views": 16326,
-      "likes": 180,
-      "posts": 107,
-      "mentions": 107,
+      "views": 16440,
+      "likes": 181,
+      "posts": 108,
+      "mentions": 108,
       "cashtag": 0,
-      "keyword": 107,
+      "keyword": 108,
       "firstPost": "Thu Apr 02 16:35:52 +0000 2026",
-      "lastPost": "Wed Dec 09 16:58:12 +0000 2026",
+      "lastPost": "Fri Dec 11 07:03:01 +0000 2026",
       "topPosts": [
         {
           "text": "Expected point value for the most popular perp DEXes\n\n@variational_io = $35-40\n@Lighter_xyz = $20-25\n@TxFlow_L1 = $1.5-2\n@OndoPerps = $0.1-0.15\n@arcus_xyz = $10-15\n@risextrade = $5-7\n@DecibelTrade = $1-1.5\n@perpltrade = $3-6\n@nadoHQ = $2.5-4\n\nTGE for @Decibel is planned for Q4, and there are hints of an $INK airdrop from Nado soon too.\n\nShould I lower or increase my expectations anywhere?",
@@ -18984,6 +18984,58 @@
       ]
     },
     {
+      "id": "1902095620590194688",
+      "name": "kriptozap⚡️",
+      "handle": "kriptozap",
+      "followers": 1300,
+      "avatar": "https://pbs.twimg.com/profile_images/1994468505429639168/TiAgnTKr_normal.jpg",
+      "views": 8302,
+      "likes": 226,
+      "posts": 51,
+      "mentions": 51,
+      "cashtag": 0,
+      "keyword": 51,
+      "firstPost": "Mon Apr 13 17:54:21 +0000 2026",
+      "lastPost": "Fri Dec 11 06:30:43 +0000 2026",
+      "topPosts": [
+        {
+          "text": "✅️Weekly Update: Maximizing Profits with Double Stitching!\n\n My @nadoHQ points arrived this week!\n• +661 points this week\n• Total reached 4,219 points \n $INK airdrop expectation:\nMinimum $1.5 per point\n\n▫️Estimated earnings: \n4,219 × 1.5 = $6,328.5 👀\n\nI’m also doing all my Nado transactions through @miracletrade\n• Total 55,000 Miracle points\n• Expectation: Minimum $1 per point\n\n→ Estimated earnings: \n55,000 × 1 = $55,000 👀\nMiracle points are still performing very strongly. \nTGE is in July — don’t miss this early opportunity! \n\nTotal Estimated Earnings:\n$6,328.5 + $55,000 = $61,328.5\n\n I’m maximizing gains by double dipping (Nado + Miracle). \nRewards are coming for those who stay patient!\nGood luck to everyone, let’s keep going! \n#Nodo #MiracleTrade #INK #Airdrop #Crypto #TGE",
+          "id": "2065464095965339912",
+          "url": "https://x.com/kriptozap/status/2065464095965339912",
+          "views": 1395,
+          "likes": 23
+        },
+        {
+          "text": "✅️Miracle Trade has sworn to hit a new ATH every week! It’s progressing steadily toward TGE. \n\n@nadoHQ and @HyperliquidX are playing a huge role in this journey. \nWe’re executing all trades through Miracle’s Super App. \nMobile in your pocket, instant open/close, no connection issues  it’s a real super app. \nHold onto this one! \n@variational_io and @risextrade are coming soon… \n\nThen we’re going to the moon!🚀\n\n #MiracleTrade #TGE #Crypto #Airdrop",
+          "id": "2065815743816438019",
+          "url": "https://x.com/kriptozap/status/2065815743816438019",
+          "views": 1207,
+          "likes": 26
+        },
+        {
+          "text": "Miracle has shipped a lot in a short time and is starting to look like a full trading super-app.🔥\n\n✅️What’s already liveMulti-DEX integration\n\n@nadoHQ , @extendedapp , and @HyperliquidX are now connected in one interface.\n\n✅️Swaps and cross-asset bridging\nIn-app swaps let users move funds between venues without leaving Miracle.\n\n@moonpay integration makes that routing smoother.\n\n✅️AI analysis\n@minara AI is integrated so users can get market analysis inside the app.\n\n✅️Prediction markets\n@Polymarket support is live.\n\n✅️Web version\nThe desktop/web version has launched.\n\n❤️Coming soonSocial trading is expected in a few weeks.  \n\n@variational_io integration is still in progress.  \nLaunchpad is planned after TGE.\n\nJust when it feels like most of the core features are already here, copy trading may still be added.\nThat’s a real super-app stack. Is there more coming? \n\nWith @miracletrade , probably yes.\nGeneral notesPoints wrapped up at 5.5M.\n\nA funding announcement is expected this month.\n\nTGE in October is still the big question and the excitement is high.",
+          "id": "2101309612129386852",
+          "url": "https://x.com/kriptozap/status/2101309612129386852",
+          "views": 788,
+          "likes": 33
+        },
+        {
+          "text": "Miracle’s volume is flowing heavily through Nado.🥇\n\nAccording to DefiLlama, the majority of trading activity on @miracletrade is currently routing via @nadoHQ (Ink):\n\n• All-time: $7.69B\n• 30D: $660M\n• 7D: $140M\n• 24H: $19.3M\n\nNado is clearly the preferred venue for Miracle users right now. With more DEXs expected to join the platform soon (including @risextrade ), it’ll be interesting to see how the routing dynamics evolve.\n\nMulti-DEX aggregation done right. 👀",
+          "id": "2124574715616387110",
+          "url": "https://x.com/kriptozap/status/2124574715616387110",
+          "views": 740,
+          "likes": 29
+        },
+        {
+          "text": "I can almost hear people saying, \n“The points season is over who’s still using this app?”\n\nPersonally, I’ve contributed 3M in volume after the points season.\n\nThere are no @miracletrade points, but I can still collect @nadoHQ , right? Looks good.\n\nThere are quite a few people like me still using it.\n The metrics aren’t bad  30M daily volume is excellent for an app.\n\nAnd get ready some very nice things will be announced soon.🌟",
+          "id": "2101617834107277775",
+          "url": "https://x.com/kriptozap/status/2101617834107277775",
+          "views": 666,
+          "likes": 27
+        }
+      ]
+    },
+    {
       "id": "1820945911666688000",
       "name": "NeutraFi",
       "handle": "NeutraFinance",
@@ -19088,58 +19140,6 @@
       ]
     },
     {
-      "id": "1902095620590194688",
-      "name": "kriptozap⚡️",
-      "handle": "kriptozap",
-      "followers": 1303,
-      "avatar": "https://pbs.twimg.com/profile_images/1994468505429639168/TiAgnTKr_normal.jpg",
-      "views": 8161,
-      "likes": 226,
-      "posts": 50,
-      "mentions": 50,
-      "cashtag": 0,
-      "keyword": 50,
-      "firstPost": "Mon Apr 13 17:54:21 +0000 2026",
-      "lastPost": "Wed Dec 02 10:56:36 +0000 2026",
-      "topPosts": [
-        {
-          "text": "✅️Weekly Update: Maximizing Profits with Double Stitching!\n\n My @nadoHQ points arrived this week!\n• +661 points this week\n• Total reached 4,219 points \n $INK airdrop expectation:\nMinimum $1.5 per point\n\n▫️Estimated earnings: \n4,219 × 1.5 = $6,328.5 👀\n\nI’m also doing all my Nado transactions through @miracletrade\n• Total 55,000 Miracle points\n• Expectation: Minimum $1 per point\n\n→ Estimated earnings: \n55,000 × 1 = $55,000 👀\nMiracle points are still performing very strongly. \nTGE is in July — don’t miss this early opportunity! \n\nTotal Estimated Earnings:\n$6,328.5 + $55,000 = $61,328.5\n\n I’m maximizing gains by double dipping (Nado + Miracle). \nRewards are coming for those who stay patient!\nGood luck to everyone, let’s keep going! \n#Nodo #MiracleTrade #INK #Airdrop #Crypto #TGE",
-          "id": "2065464095965339912",
-          "url": "https://x.com/kriptozap/status/2065464095965339912",
-          "views": 1395,
-          "likes": 23
-        },
-        {
-          "text": "✅️Miracle Trade has sworn to hit a new ATH every week! It’s progressing steadily toward TGE. \n\n@nadoHQ and @HyperliquidX are playing a huge role in this journey. \nWe’re executing all trades through Miracle’s Super App. \nMobile in your pocket, instant open/close, no connection issues  it’s a real super app. \nHold onto this one! \n@variational_io and @risextrade are coming soon… \n\nThen we’re going to the moon!🚀\n\n #MiracleTrade #TGE #Crypto #Airdrop",
-          "id": "2065815743816438019",
-          "url": "https://x.com/kriptozap/status/2065815743816438019",
-          "views": 1207,
-          "likes": 26
-        },
-        {
-          "text": "Miracle has shipped a lot in a short time and is starting to look like a full trading super-app.🔥\n\n✅️What’s already liveMulti-DEX integration\n\n@nadoHQ , @extendedapp , and @HyperliquidX are now connected in one interface.\n\n✅️Swaps and cross-asset bridging\nIn-app swaps let users move funds between venues without leaving Miracle.\n\n@moonpay integration makes that routing smoother.\n\n✅️AI analysis\n@minara AI is integrated so users can get market analysis inside the app.\n\n✅️Prediction markets\n@Polymarket support is live.\n\n✅️Web version\nThe desktop/web version has launched.\n\n❤️Coming soonSocial trading is expected in a few weeks.  \n\n@variational_io integration is still in progress.  \nLaunchpad is planned after TGE.\n\nJust when it feels like most of the core features are already here, copy trading may still be added.\nThat’s a real super-app stack. Is there more coming? \n\nWith @miracletrade , probably yes.\nGeneral notesPoints wrapped up at 5.5M.\n\nA funding announcement is expected this month.\n\nTGE in October is still the big question and the excitement is high.",
-          "id": "2101309612129386852",
-          "url": "https://x.com/kriptozap/status/2101309612129386852",
-          "views": 788,
-          "likes": 33
-        },
-        {
-          "text": "Miracle’s volume is flowing heavily through Nado.🥇\n\nAccording to DefiLlama, the majority of trading activity on @miracletrade is currently routing via @nadoHQ (Ink):\n\n• All-time: $7.69B\n• 30D: $660M\n• 7D: $140M\n• 24H: $19.3M\n\nNado is clearly the preferred venue for Miracle users right now. With more DEXs expected to join the platform soon (including @risextrade ), it’ll be interesting to see how the routing dynamics evolve.\n\nMulti-DEX aggregation done right. 👀",
-          "id": "2124574715616387110",
-          "url": "https://x.com/kriptozap/status/2124574715616387110",
-          "views": 740,
-          "likes": 29
-        },
-        {
-          "text": "I can almost hear people saying, \n“The points season is over who’s still using this app?”\n\nPersonally, I’ve contributed 3M in volume after the points season.\n\nThere are no @miracletrade points, but I can still collect @nadoHQ , right? Looks good.\n\nThere are quite a few people like me still using it.\n The metrics aren’t bad  30M daily volume is excellent for an app.\n\nAnd get ready some very nice things will be announced soon.🌟",
-          "id": "2101617834107277775",
-          "url": "https://x.com/kriptozap/status/2101617834107277775",
-          "views": 666,
-          "likes": 27
-        }
-      ]
-    },
-    {
       "id": "2882686767",
       "name": "Krzysztof Dąbrowski",
       "handle": "SkyIsTheTaker",
@@ -19240,6 +19240,44 @@
           "url": "https://x.com/0xZebaoth/status/2058470841567023373",
           "views": 143,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "922120428843388930",
+      "name": "Ivan Paskar",
+      "handle": "paskal_navi",
+      "followers": 2660,
+      "avatar": "https://pbs.twimg.com/profile_images/2007084071352987648/sA7W5oDF_normal.jpg",
+      "views": 8081,
+      "likes": 84,
+      "posts": 3,
+      "mentions": 3,
+      "cashtag": 0,
+      "keyword": 3,
+      "firstPost": "Thu Apr 02 08:21:48 +0000 2026",
+      "lastPost": "Fri Dec 11 08:46:06 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Imagine if Coinbase or Binance would give you COIN / BNB early for being active.\n\nNow you can do this by stacking $INK points on @krakenpro in addition to @nadoHQ @tydrohq \n\nIf you missed Hyperliquid don’t miss this one. Register to trade:\n🟣Kraken https://t.co/4zdVrl1MaA \n⚫️Nado https://t.co/7SYFo70Lx9",
+          "id": "2043804138614694059",
+          "url": "https://x.com/paskal_navi/status/2043804138614694059",
+          "views": 7087,
+          "likes": 68
+        },
+        {
+          "text": "Today is a great day to register an account on @krakenpro X @nadoHQ before everyone else does that 🤝",
+          "id": "2039619294447665287",
+          "url": "https://x.com/paskal_navi/status/2039619294447665287",
+          "views": 851,
+          "likes": 13
+        },
+        {
+          "text": "@0x_snatch @inkonchain @nadoHQ @tydrohq top 5 🫳",
+          "id": "2131309538162979222",
+          "url": "https://x.com/paskal_navi/status/2131309538162979222",
+          "views": 143,
+          "likes": 3
         }
       ]
     },
@@ -19680,37 +19718,6 @@
           "url": "https://x.com/CryptoYieldGuy/status/2075699435259203841",
           "views": 477,
           "likes": 6
-        }
-      ]
-    },
-    {
-      "id": "922120428843388930",
-      "name": "Ivan Paskar",
-      "handle": "paskal_navi",
-      "followers": 2337,
-      "avatar": "https://pbs.twimg.com/profile_images/2007084071352987648/sA7W5oDF_normal.jpg",
-      "views": 7938,
-      "likes": 81,
-      "posts": 2,
-      "mentions": 2,
-      "cashtag": 0,
-      "keyword": 2,
-      "firstPost": "Thu Apr 02 08:21:48 +0000 2026",
-      "lastPost": "Mon Apr 13 21:30:53 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Imagine if Coinbase or Binance would give you COIN / BNB early for being active.\n\nNow you can do this by stacking $INK points on @krakenpro in addition to @nadoHQ @tydrohq \n\nIf you missed Hyperliquid don’t miss this one. Register to trade:\n🟣Kraken https://t.co/4zdVrl1MaA \n⚫️Nado https://t.co/7SYFo70Lx9",
-          "id": "2043804138614694059",
-          "url": "https://x.com/paskal_navi/status/2043804138614694059",
-          "views": 7087,
-          "likes": 68
-        },
-        {
-          "text": "Today is a great day to register an account on @krakenpro X @nadoHQ before everyone else does that 🤝",
-          "id": "2039619294447665287",
-          "url": "https://x.com/paskal_navi/status/2039619294447665287",
-          "views": 851,
-          "likes": 13
         }
       ]
     },
@@ -20432,6 +20439,58 @@
       ]
     },
     {
+      "id": "1970251910352605184",
+      "name": "Aman",
+      "handle": "AmanXBT",
+      "followers": 486,
+      "avatar": "https://pbs.twimg.com/profile_images/2023310928507469824/AgCiMHCq_normal.jpg",
+      "views": 7572,
+      "likes": 99,
+      "posts": 52,
+      "mentions": 52,
+      "cashtag": 0,
+      "keyword": 52,
+      "firstPost": "Sat Jan 03 08:56:14 +0000 2026",
+      "lastPost": "Fri Dec 11 13:14:00 +0000 2026",
+      "topPosts": [
+        {
+          "text": "perps dex per points values i’m expecting on day one:\n\n• @variational_io - $45 to $55  \n• @grvt_io - $8 to $9  \n• @extendedapp - $0.8 to $1  \n• @tradehotstuff - $0.05 to $0.07  \n• @nadoHQ - $1.5 to $2  \n• @pacifica_fi - $0.4 to $0.7  \n• @01Exchange - $1 to $1.5  \n• @dango - $0.2 to $0.4  \n• @tread_fi - $1 to $1.2",
+          "id": "2067659183655473449",
+          "url": "https://x.com/AmanXBT/status/2067659183655473449",
+          "views": 3447,
+          "likes": 64
+        },
+        {
+          "text": "@rinneXBT @nadoHQ wdym?",
+          "id": "2032835840897069285",
+          "url": "https://x.com/AmanXBT/status/2032835840897069285",
+          "views": 340,
+          "likes": 1
+        },
+        {
+          "text": "@Ox_ava_web3 @variational_io @grvt_io @extendedapp @tradehotstuff @nadoHQ @pacifica_fi @01Exchange @dango not bullish on that",
+          "id": "2067674361650397628",
+          "url": "https://x.com/AmanXBT/status/2067674361650397628",
+          "views": 199,
+          "likes": 1
+        },
+        {
+          "text": "@Habibxweb3 @variational_io @grvt_io @extendedapp @tradehotstuff @nadoHQ @pacifica_fi @01Exchange @dango it's hard to get one point rn 😔",
+          "id": "2067661226092728652",
+          "url": "https://x.com/AmanXBT/status/2067661226092728652",
+          "views": 192,
+          "likes": 2
+        },
+        {
+          "text": "@muarmemuar @variational_io @nadoHQ after checking @variational_io stats, it looks undervalued right now. bear pressure is holding it down, but in a bull phase I can see $35+ per point...",
+          "id": "2026273832127037597",
+          "url": "https://x.com/AmanXBT/status/2026273832127037597",
+          "views": 176,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1338288005837189126",
       "name": "猪猪熊🐻",
       "handle": "hyyuan99",
@@ -20531,58 +20590,6 @@
           "id": "2019820996707185090",
           "url": "https://x.com/DioeconmeXBT/status/2019820996707185090",
           "views": 454,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1970251910352605184",
-      "name": "Aman",
-      "handle": "AmanXBT",
-      "followers": 453,
-      "avatar": "https://pbs.twimg.com/profile_images/2023310928507469824/AgCiMHCq_normal.jpg",
-      "views": 7510,
-      "likes": 99,
-      "posts": 51,
-      "mentions": 51,
-      "cashtag": 0,
-      "keyword": 51,
-      "firstPost": "Sat Jan 03 08:56:14 +0000 2026",
-      "lastPost": "Sun Nov 29 19:35:02 +0000 2026",
-      "topPosts": [
-        {
-          "text": "perps dex per points values i’m expecting on day one:\n\n• @variational_io - $45 to $55  \n• @grvt_io - $8 to $9  \n• @extendedapp - $0.8 to $1  \n• @tradehotstuff - $0.05 to $0.07  \n• @nadoHQ - $1.5 to $2  \n• @pacifica_fi - $0.4 to $0.7  \n• @01Exchange - $1 to $1.5  \n• @dango - $0.2 to $0.4  \n• @tread_fi - $1 to $1.2",
-          "id": "2067659183655473449",
-          "url": "https://x.com/AmanXBT/status/2067659183655473449",
-          "views": 3447,
-          "likes": 64
-        },
-        {
-          "text": "@rinneXBT @nadoHQ wdym?",
-          "id": "2032835840897069285",
-          "url": "https://x.com/AmanXBT/status/2032835840897069285",
-          "views": 340,
-          "likes": 1
-        },
-        {
-          "text": "@Ox_ava_web3 @variational_io @grvt_io @extendedapp @tradehotstuff @nadoHQ @pacifica_fi @01Exchange @dango not bullish on that",
-          "id": "2067674361650397628",
-          "url": "https://x.com/AmanXBT/status/2067674361650397628",
-          "views": 199,
-          "likes": 1
-        },
-        {
-          "text": "@Habibxweb3 @variational_io @grvt_io @extendedapp @tradehotstuff @nadoHQ @pacifica_fi @01Exchange @dango it's hard to get one point rn 😔",
-          "id": "2067661226092728652",
-          "url": "https://x.com/AmanXBT/status/2067661226092728652",
-          "views": 192,
-          "likes": 2
-        },
-        {
-          "text": "@muarmemuar @variational_io @nadoHQ after checking @variational_io stats, it looks undervalued right now. bear pressure is holding it down, but in a bull phase I can see $35+ per point...",
-          "id": "2026273832127037597",
-          "url": "https://x.com/AmanXBT/status/2026273832127037597",
-          "views": 176,
           "likes": 0
         }
       ]
@@ -24759,6 +24766,58 @@
       ]
     },
     {
+      "id": "1357947289193488386",
+      "name": "XYZ Crypto",
+      "handle": "XYZCryptos",
+      "followers": 5715,
+      "avatar": "https://pbs.twimg.com/profile_images/2099346585830461440/x0tfJRgN_normal.jpg",
+      "views": 5774,
+      "likes": 105,
+      "posts": 13,
+      "mentions": 13,
+      "cashtag": 0,
+      "keyword": 13,
+      "firstPost": "Fri Feb 20 20:10:23 +0000 2026",
+      "lastPost": "Fri Dec 11 13:14:32 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Best Perp Dex For Upcoming Airdrop + Product Is Top Notch.\n\nMy Priority 👇\n\n@variational_io My FAV \n@risex cex like exp & tech is solid\n\nOther 👇\n\n@dango\n@tradehotstuff\n@liquidtrading \n@nadoHQ \n@01Exchange \n@extendedapp \n@pacifica_fi \n@bulktrade \n@sodex_official \n\nAnymore ????????",
+          "id": "2062023268073435263",
+          "url": "https://x.com/XYZCryptos/status/2062023268073435263",
+          "views": 1184,
+          "likes": 21
+        },
+        {
+          "text": "We Are Eagerly Waiting for These TGEs! 👀\n\n@variational_io\n@jumperapp\n@inkonchain + @nadoHQ\n@pacifica_fi\n@soneium\n@sodex_official (Rewards)\n@OndoPerps\n@CashmereLabs\n\nWhich TGE Are You Most Excited About? 👀",
+          "id": "2131363579412771130",
+          "url": "https://x.com/XYZCryptos/status/2131363579412771130",
+          "views": 809,
+          "likes": 18
+        },
+        {
+          "text": "Airdrop in Perp Dex 2026\n\n@variational_io\n@extendedapp ( Slightly Late )\n@nadoHQ\n@cascade_xyz\n@tradehotstuff\n@01Exchange\n@nadoHQ\n@DecibelTrade\n@hibachi_xyz\ntradefi\n@etherealdex\n@pacifica_fi\n@ostium\n@perpltrade\n@grvt_io ( Too Late )\n@Dreamcash\n@liquidtrading\nRisex\n@bulktrade \n\nAll List Is Here ⤵️ Start\nhttps://t.co/NbRhJbPATa",
+          "id": "2037903379251532210",
+          "url": "https://x.com/XYZCryptos/status/2037903379251532210",
+          "views": 736,
+          "likes": 7
+        },
+        {
+          "text": "My Favourite Perp Dex & I am farming For Airdrop.\n\n@variational_io I have 2.82k Points & I am OG  ( My Favourite ) \n\n@HyperliquidX Previously Got 1290 Token ( On Of The Biggest Airdrop For Me ) Now Still I am using.\n\n@nadoHQ Just Started ( My Favourite ) \n\n@pacifica_fi Bootstraped ( My Favourite ) \n\n@01Exchange Joined Earlier And Now I have 154 Points ( My Favourite ) \n\n@liquidtrading \n\n@extendedapp \n\n@tradehotstuff \n\n@sodex_official",
+          "id": "2027262425951879265",
+          "url": "https://x.com/XYZCryptos/status/2027262425951879265",
+          "views": 638,
+          "likes": 12
+        },
+        {
+          "text": "My favourite Perp Dex For Trading \n\n@HyperliquidX Forever \n@Lighter_xyz For Scalping \n@variational_io For Altcoins \n@ostium For RWA\n\nNow I am farming \n\n@01Exchange \n@nadoHQ \n@pacifica_fi \n@sodex_official \n@hibachi_xyz",
+          "id": "2036847409427566621",
+          "url": "https://x.com/XYZCryptos/status/2036847409427566621",
+          "views": 578,
+          "likes": 10
+        }
+      ]
+    },
+    {
       "id": "1914569481017548800",
       "name": "RitMEX",
       "handle": "ritmex_crypto",
@@ -25836,6 +25895,58 @@
       ]
     },
     {
+      "id": "2271255174",
+      "name": "Miyulux",
+      "handle": "iam_miyulux",
+      "followers": 3962,
+      "avatar": "https://pbs.twimg.com/profile_images/2092707599657353216/dnOfsjXV_normal.jpg",
+      "views": 5385,
+      "likes": 49,
+      "posts": 29,
+      "mentions": 29,
+      "cashtag": 0,
+      "keyword": 29,
+      "firstPost": "Thu Jan 08 10:45:13 +0000 2026",
+      "lastPost": "Fri Dec 11 10:09:43 +0000 2026",
+      "topPosts": [
+        {
+          "text": "> How much time is left for perp dexs\n\n• @grvt_io  → 2 month 2w left\n• @nadoHQ  → ~5 month left\n• @01Exchange  →  5 month left\n• @extendedapp  → ongoing \n• @pacifica_fi  → ongoing (self funded team hard to find)\n• @ostium  → ongoing (2× boosts this week)\n• @reya_xyz  → ongoing (very few people inside becouse of delays)\n• @hibachi_xyz  → 2 week left\n• @variational_io  → ends tomorrow\n\n> If I miss any let me know.",
+          "id": "2045045931788083446",
+          "url": "https://x.com/iam_miyulux/status/2045045931788083446",
+          "views": 3232,
+          "likes": 40
+        },
+        {
+          "text": "@Defi_Warhol @HyperliquidX @etherealdex @variational_io @extendedapp @ostium @nadoHQ @pacifica_fi @edgeX_exchange @OfficialApeXdex @BullpenFi fr? all these for airdrops? most of 'em gonna be tiny payouts",
+          "id": "2032445805039144979",
+          "url": "https://x.com/iam_miyulux/status/2032445805039144979",
+          "views": 516,
+          "likes": 0
+        },
+        {
+          "text": "@uweys_16 @grvt_io @nadoHQ @01Exchange @extendedapp @pacifica_fi @ostium https://t.co/Q6MBDbjS9Z",
+          "id": "2045049040165900461",
+          "url": "https://x.com/iam_miyulux/status/2045049040165900461",
+          "views": 411,
+          "likes": 1
+        },
+        {
+          "text": "@deTEfabulaNar_ @risextrade @reya_xyz @miracletrade @grvt_io @variational_io @extendedapp @StandX_Official @pacifica_fi @nadoHQ @hibachi_xyz @ostium reyayı şu pis kedili kadına koymasaydık iyiydi XD",
+          "id": "2049164359838957581",
+          "url": "https://x.com/iam_miyulux/status/2049164359838957581",
+          "views": 319,
+          "likes": 1
+        },
+        {
+          "text": "@nuraymetinoz @grvt_io @nadoHQ @01Exchange @extendedapp @pacifica_fi @ostium https://t.co/534OnjDgfj",
+          "id": "2045048198826205366",
+          "url": "https://x.com/iam_miyulux/status/2045048198826205366",
+          "views": 186,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1481262395075014656",
       "name": "DingleDolph (🪽)",
       "handle": "0xDingleDolph",
@@ -25936,58 +26047,6 @@
           "url": "https://x.com/AvirupPranto/status/2011094063832047970",
           "views": 133,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "2271255174",
-      "name": "Miyulux",
-      "handle": "iam_miyulux",
-      "followers": 1405,
-      "avatar": "https://pbs.twimg.com/profile_images/2007041056869687296/94l665t4_normal.jpg",
-      "views": 5346,
-      "likes": 48,
-      "posts": 28,
-      "mentions": 28,
-      "cashtag": 0,
-      "keyword": 28,
-      "firstPost": "Thu Jan 08 10:45:13 +0000 2026",
-      "lastPost": "Tue Apr 28 16:30:29 +0000 2026",
-      "topPosts": [
-        {
-          "text": "> How much time is left for perp dexs\n\n• @grvt_io  → 2 month 2w left\n• @nadoHQ  → ~5 month left\n• @01Exchange  →  5 month left\n• @extendedapp  → ongoing \n• @pacifica_fi  → ongoing (self funded team hard to find)\n• @ostium  → ongoing (2× boosts this week)\n• @reya_xyz  → ongoing (very few people inside becouse of delays)\n• @hibachi_xyz  → 2 week left\n• @variational_io  → ends tomorrow\n\n> If I miss any let me know.",
-          "id": "2045045931788083446",
-          "url": "https://x.com/iam_miyulux/status/2045045931788083446",
-          "views": 3232,
-          "likes": 40
-        },
-        {
-          "text": "@Defi_Warhol @HyperliquidX @etherealdex @variational_io @extendedapp @ostium @nadoHQ @pacifica_fi @edgeX_exchange @OfficialApeXdex @BullpenFi fr? all these for airdrops? most of 'em gonna be tiny payouts",
-          "id": "2032445805039144979",
-          "url": "https://x.com/iam_miyulux/status/2032445805039144979",
-          "views": 516,
-          "likes": 0
-        },
-        {
-          "text": "@uweys_16 @grvt_io @nadoHQ @01Exchange @extendedapp @pacifica_fi @ostium https://t.co/Q6MBDbjS9Z",
-          "id": "2045049040165900461",
-          "url": "https://x.com/iam_miyulux/status/2045049040165900461",
-          "views": 411,
-          "likes": 1
-        },
-        {
-          "text": "@deTEfabulaNar_ @risextrade @reya_xyz @miracletrade @grvt_io @variational_io @extendedapp @StandX_Official @pacifica_fi @nadoHQ @hibachi_xyz @ostium reyayı şu pis kedili kadına koymasaydık iyiydi XD",
-          "id": "2049164359838957581",
-          "url": "https://x.com/iam_miyulux/status/2049164359838957581",
-          "views": 319,
-          "likes": 1
-        },
-        {
-          "text": "@nuraymetinoz @grvt_io @nadoHQ @01Exchange @extendedapp @pacifica_fi @ostium https://t.co/534OnjDgfj",
-          "id": "2045048198826205366",
-          "url": "https://x.com/iam_miyulux/status/2045048198826205366",
-          "views": 186,
-          "likes": 1
         }
       ]
     },
@@ -27710,54 +27769,54 @@
       ]
     },
     {
-      "id": "1357947289193488386",
-      "name": "XYZ Crypto",
-      "handle": "XYZCryptos",
-      "followers": 5667,
-      "avatar": "https://pbs.twimg.com/profile_images/2099346585830461440/x0tfJRgN_normal.jpg",
-      "views": 4909,
-      "likes": 86,
-      "posts": 11,
-      "mentions": 11,
+      "id": "899737840317345792",
+      "name": "Jerry",
+      "handle": "Edemblinks",
+      "followers": 1331,
+      "avatar": "https://pbs.twimg.com/profile_images/1883800533925765120/-mMLYK7q_normal.jpg",
+      "views": 4922,
+      "likes": 45,
+      "posts": 53,
+      "mentions": 53,
       "cashtag": 0,
-      "keyword": 11,
-      "firstPost": "Fri Feb 20 20:10:23 +0000 2026",
-      "lastPost": "Wed Oct 21 16:52:27 +0000 2026",
+      "keyword": 53,
+      "firstPost": "Sun Jan 04 18:29:55 +0000 2026",
+      "lastPost": "Fri Dec 11 06:34:38 +0000 2026",
       "topPosts": [
         {
-          "text": "Best Perp Dex For Upcoming Airdrop + Product Is Top Notch.\n\nMy Priority 👇\n\n@variational_io My FAV \n@risex cex like exp & tech is solid\n\nOther 👇\n\n@dango\n@tradehotstuff\n@liquidtrading \n@nadoHQ \n@01Exchange \n@extendedapp \n@pacifica_fi \n@bulktrade \n@sodex_official \n\nAnymore ????????",
-          "id": "2062023268073435263",
-          "url": "https://x.com/XYZCryptos/status/2062023268073435263",
-          "views": 1184,
-          "likes": 21
+          "text": "@nadoHQ Points concluded, keep your fingers crossed for what’s next.",
+          "id": "2121092899131568341",
+          "url": "https://x.com/Edemblinks/status/2121092899131568341",
+          "views": 320,
+          "likes": 0
         },
         {
-          "text": "Airdrop in Perp Dex 2026\n\n@variational_io\n@extendedapp ( Slightly Late )\n@nadoHQ\n@cascade_xyz\n@tradehotstuff\n@01Exchange\n@nadoHQ\n@DecibelTrade\n@hibachi_xyz\ntradefi\n@etherealdex\n@pacifica_fi\n@ostium\n@perpltrade\n@grvt_io ( Too Late )\n@Dreamcash\n@liquidtrading\nRisex\n@bulktrade \n\nAll List Is Here ⤵️ Start\nhttps://t.co/NbRhJbPATa",
-          "id": "2037903379251532210",
-          "url": "https://x.com/XYZCryptos/status/2037903379251532210",
-          "views": 736,
-          "likes": 7
+          "text": "@nadoHQ Call me Templar Shikudo 🫡",
+          "id": "2100953013485441323",
+          "url": "https://x.com/Edemblinks/status/2100953013485441323",
+          "views": 316,
+          "likes": 0
         },
         {
-          "text": "My Favourite Perp Dex & I am farming For Airdrop.\n\n@variational_io I have 2.82k Points & I am OG  ( My Favourite ) \n\n@HyperliquidX Previously Got 1290 Token ( On Of The Biggest Airdrop For Me ) Now Still I am using.\n\n@nadoHQ Just Started ( My Favourite ) \n\n@pacifica_fi Bootstraped ( My Favourite ) \n\n@01Exchange Joined Earlier And Now I have 154 Points ( My Favourite ) \n\n@liquidtrading \n\n@extendedapp \n\n@tradehotstuff \n\n@sodex_official",
-          "id": "2027262425951879265",
-          "url": "https://x.com/XYZCryptos/status/2027262425951879265",
-          "views": 638,
-          "likes": 12
+          "text": "@M1ttelmeer @nadoHQ How did you get such low Cost/point? Is it through referral or are you holding an NFT?",
+          "id": "2030334176725999919",
+          "url": "https://x.com/Edemblinks/status/2030334176725999919",
+          "views": 302,
+          "likes": 1
         },
         {
-          "text": "My favourite Perp Dex For Trading \n\n@HyperliquidX Forever \n@Lighter_xyz For Scalping \n@variational_io For Altcoins \n@ostium For RWA\n\nNow I am farming \n\n@01Exchange \n@nadoHQ \n@pacifica_fi \n@sodex_official \n@hibachi_xyz",
-          "id": "2036847409427566621",
-          "url": "https://x.com/XYZCryptos/status/2036847409427566621",
-          "views": 578,
-          "likes": 10
+          "text": "@nadoHQ Join in now!\n\nCode: FzpOSwX\n\nhttps://t.co/54PwCQrZD4",
+          "id": "2042267662533668943",
+          "url": "https://x.com/Edemblinks/status/2042267662533668943",
+          "views": 279,
+          "likes": 1
         },
         {
-          "text": "Perp Dex Airdrop ( My Top Priorities Based On Potential ) \n\nTop & Unique ⤵️\n\n1️⃣@variational_io\n2️⃣@nadoHQ \n3️⃣@ostium \n\nBest But Early & I am not betting Much ⤵️\n\n1️⃣@01Exchange  \n2️⃣@pacifica_fi\n3️⃣@liquidtrading \n4️⃣@hibachi_xyz \n5️⃣@sodex_official \n6️⃣@dango \n\nTerminal ⤵️\n\n1️⃣@tread_fi \n2️⃣@terminaltrading \n\nAll Perp Dex List ⤵️\nhttps://t.co/NbRhJbP33C",
-          "id": "2045466446776476018",
-          "url": "https://x.com/XYZCryptos/status/2045466446776476018",
-          "views": 547,
-          "likes": 16
+          "text": "@nadoHQ Community first 🫡",
+          "id": "2069872852421976188",
+          "url": "https://x.com/Edemblinks/status/2069872852421976188",
+          "views": 271,
+          "likes": 4
         }
       ]
     },
@@ -28070,58 +28129,6 @@
           "url": "https://x.com/YEYEmeta/status/2093627642335678946",
           "views": 421,
           "likes": 3
-        }
-      ]
-    },
-    {
-      "id": "899737840317345792",
-      "name": "Jerry",
-      "handle": "Edemblinks",
-      "followers": 1317,
-      "avatar": "https://pbs.twimg.com/profile_images/1883800533925765120/-mMLYK7q_normal.jpg",
-      "views": 4789,
-      "likes": 44,
-      "posts": 52,
-      "mentions": 52,
-      "cashtag": 0,
-      "keyword": 52,
-      "firstPost": "Sun Jan 04 18:29:55 +0000 2026",
-      "lastPost": "Wed Nov 25 15:10:07 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@nadoHQ Points concluded, keep your fingers crossed for what’s next.",
-          "id": "2121092899131568341",
-          "url": "https://x.com/Edemblinks/status/2121092899131568341",
-          "views": 320,
-          "likes": 0
-        },
-        {
-          "text": "@nadoHQ Call me Templar Shikudo 🫡",
-          "id": "2100953013485441323",
-          "url": "https://x.com/Edemblinks/status/2100953013485441323",
-          "views": 316,
-          "likes": 0
-        },
-        {
-          "text": "@M1ttelmeer @nadoHQ How did you get such low Cost/point? Is it through referral or are you holding an NFT?",
-          "id": "2030334176725999919",
-          "url": "https://x.com/Edemblinks/status/2030334176725999919",
-          "views": 302,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ Join in now!\n\nCode: FzpOSwX\n\nhttps://t.co/54PwCQrZD4",
-          "id": "2042267662533668943",
-          "url": "https://x.com/Edemblinks/status/2042267662533668943",
-          "views": 279,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ Community first 🫡",
-          "id": "2069872852421976188",
-          "url": "https://x.com/Edemblinks/status/2069872852421976188",
-          "views": 271,
-          "likes": 4
         }
       ]
     },
@@ -31233,6 +31240,58 @@
       ]
     },
     {
+      "id": "1425428601650954240",
+      "name": "Carlo⚖️",
+      "handle": "CarloDAngelo",
+      "followers": 18815,
+      "avatar": "https://pbs.twimg.com/profile_images/2096021647652200450/_HT_srg__normal.jpg",
+      "views": 3957,
+      "likes": 41,
+      "posts": 17,
+      "mentions": 17,
+      "cashtag": 0,
+      "keyword": 17,
+      "firstPost": "Sat Aug 29 15:53:57 +0000 2026",
+      "lastPost": "Fri Dec 11 12:56:55 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Ink is becoming much more than “Kraken’s L2.”\n\nI spent today mapping the infrastructure forming underneath it—stablecoins, @krakenfx Wallet, @tydrohq, @nadoHQ, RWAs, identity, and the path from regulated exchange liquidity into onchain finance.\n\nThe biggest question isn’t just when $INK launches.\n\nIt’s: what money will actually power the Ink economy, and how will Kraken move users and liquidity into it?\n@inkonchain 🫟\nI wrote up the thesis here:",
+          "id": "2094603067245133938",
+          "url": "https://x.com/CarloDAngelo/status/2094603067245133938",
+          "views": 2276,
+          "likes": 26
+        },
+        {
+          "text": "@cruelhandeth @EthSbrio @inkfndhq @inkonchain @krakenfx @nadoHQ @tydrohq @Quotrons404 🫟",
+          "id": "2095481559583178877",
+          "url": "https://x.com/CarloDAngelo/status/2095481559583178877",
+          "views": 499,
+          "likes": 6
+        },
+        {
+          "text": "@seer_xyz @inkonchain @labs_onink @nadoHQ Check out my Ink Ledger newsletter",
+          "id": "2095142740090560636",
+          "url": "https://x.com/CarloDAngelo/status/2095142740090560636",
+          "views": 277,
+          "likes": 1
+        },
+        {
+          "text": "@0x_snatch @inkonchain @nadoHQ @tydrohq 🫟",
+          "id": "2131372659934175468",
+          "url": "https://x.com/CarloDAngelo/status/2131372659934175468",
+          "views": 151,
+          "likes": 1
+        },
+        {
+          "text": "@0x_snatch @nadoHQ Amazing",
+          "id": "2101827045684601254",
+          "url": "https://x.com/CarloDAngelo/status/2101827045684601254",
+          "views": 119,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1444242915505709056",
       "name": "Tweenky",
       "handle": "tweenky_eth",
@@ -31908,58 +31967,6 @@
           "url": "https://x.com/doubletop_io/status/2024868794200359270",
           "views": 63,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1425428601650954240",
-      "name": "Carlo⚖️",
-      "handle": "CarloDAngelo",
-      "followers": 18782,
-      "avatar": "https://pbs.twimg.com/profile_images/2096021647652200450/_HT_srg__normal.jpg",
-      "views": 3806,
-      "likes": 40,
-      "posts": 16,
-      "mentions": 16,
-      "cashtag": 0,
-      "keyword": 16,
-      "firstPost": "Sat Aug 29 15:53:57 +0000 2026",
-      "lastPost": "Tue Dec 01 18:37:52 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Ink is becoming much more than “Kraken’s L2.”\n\nI spent today mapping the infrastructure forming underneath it—stablecoins, @krakenfx Wallet, @tydrohq, @nadoHQ, RWAs, identity, and the path from regulated exchange liquidity into onchain finance.\n\nThe biggest question isn’t just when $INK launches.\n\nIt’s: what money will actually power the Ink economy, and how will Kraken move users and liquidity into it?\n@inkonchain 🫟\nI wrote up the thesis here:",
-          "id": "2094603067245133938",
-          "url": "https://x.com/CarloDAngelo/status/2094603067245133938",
-          "views": 2276,
-          "likes": 26
-        },
-        {
-          "text": "@cruelhandeth @EthSbrio @inkfndhq @inkonchain @krakenfx @nadoHQ @tydrohq @Quotrons404 🫟",
-          "id": "2095481559583178877",
-          "url": "https://x.com/CarloDAngelo/status/2095481559583178877",
-          "views": 499,
-          "likes": 6
-        },
-        {
-          "text": "@seer_xyz @inkonchain @labs_onink @nadoHQ Check out my Ink Ledger newsletter",
-          "id": "2095142740090560636",
-          "url": "https://x.com/CarloDAngelo/status/2095142740090560636",
-          "views": 277,
-          "likes": 1
-        },
-        {
-          "text": "@0x_snatch @nadoHQ Amazing",
-          "id": "2101827045684601254",
-          "url": "https://x.com/CarloDAngelo/status/2101827045684601254",
-          "views": 119,
-          "likes": 1
-        },
-        {
-          "text": "@seer_xyz @inkonchain @labs_onink @nadoHQ Also, nice Argo https://t.co/LcyPjlfnFs",
-          "id": "2095146475067953260",
-          "url": "https://x.com/CarloDAngelo/status/2095146475067953260",
-          "views": 115,
-          "likes": 2
         }
       ]
     },
@@ -33615,6 +33622,58 @@
       ]
     },
     {
+      "id": "1493510149159407616",
+      "name": "Huber",
+      "handle": "devhubi4",
+      "followers": 723,
+      "avatar": "https://pbs.twimg.com/profile_images/2125352259554836481/W-Jvyh3U_normal.jpg",
+      "views": 3465,
+      "likes": 48,
+      "posts": 18,
+      "mentions": 18,
+      "cashtag": 0,
+      "keyword": 18,
+      "firstPost": "Thu Oct 22 11:05:56 +0000 2026",
+      "lastPost": "Fri Dec 11 17:24:19 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Markets are rough right now but that's no reason to get discouraged.\n\nThere will always be opportunities to make money. Stay patient and keep grinding.\n\nAlso @nadoHQ has something nice for traders 👀\n\n$90K in Cash Rewards on top of your regular trading activity.\n\n$50K unlocks at the start of each week and traders get their share based on trading activity.\n\nAnother $40K unlocks as weekly platform volume grows from $1.05B to $2.45B\n\nSo even when the market is down there are still ways to earn\n\nKeep trading smart and stay bullish fam",
+          "id": "2126304846290575545",
+          "url": "https://x.com/devhubi4/status/2126304846290575545",
+          "views": 636,
+          "likes": 14
+        },
+        {
+          "text": "@nadoHQ 🫡💜",
+          "id": "2121048693675540931",
+          "url": "https://x.com/devhubi4/status/2121048693675540931",
+          "views": 447,
+          "likes": 1
+        },
+        {
+          "text": "Still clicking buttons on @nadoHQ\n\nStill waiting for GTA 6 https://t.co/U6r5IfGcRj",
+          "id": "2117568453620236334",
+          "url": "https://x.com/devhubi4/status/2117568453620236334",
+          "views": 401,
+          "likes": 13
+        },
+        {
+          "text": "@nadoHQ 🔥🔥🔥",
+          "id": "2115828508534665570",
+          "url": "https://x.com/devhubi4/status/2115828508534665570",
+          "views": 337,
+          "likes": 1
+        },
+        {
+          "text": "@nadoHQ Congrats Nado great result",
+          "id": "2114752104405332159",
+          "url": "https://x.com/devhubi4/status/2114752104405332159",
+          "views": 317,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "786662054",
       "name": "记得爱强",
       "handle": "aiqiang888",
@@ -34411,58 +34470,6 @@
           "url": "https://x.com/0xkingsmans/status/2107885755574182094",
           "views": 281,
           "likes": 12
-        }
-      ]
-    },
-    {
-      "id": "1493510149159407616",
-      "name": "Huber",
-      "handle": "devhubi4",
-      "followers": 726,
-      "avatar": "https://pbs.twimg.com/profile_images/2125352259554836481/W-Jvyh3U_normal.jpg",
-      "views": 3368,
-      "likes": 47,
-      "posts": 16,
-      "mentions": 16,
-      "cashtag": 0,
-      "keyword": 16,
-      "firstPost": "Thu Oct 22 11:05:56 +0000 2026",
-      "lastPost": "Fri Dec 04 19:51:41 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Markets are rough right now but that's no reason to get discouraged.\n\nThere will always be opportunities to make money. Stay patient and keep grinding.\n\nAlso @nadoHQ has something nice for traders 👀\n\n$90K in Cash Rewards on top of your regular trading activity.\n\n$50K unlocks at the start of each week and traders get their share based on trading activity.\n\nAnother $40K unlocks as weekly platform volume grows from $1.05B to $2.45B\n\nSo even when the market is down there are still ways to earn\n\nKeep trading smart and stay bullish fam",
-          "id": "2126304846290575545",
-          "url": "https://x.com/devhubi4/status/2126304846290575545",
-          "views": 636,
-          "likes": 14
-        },
-        {
-          "text": "@nadoHQ 🫡💜",
-          "id": "2121048693675540931",
-          "url": "https://x.com/devhubi4/status/2121048693675540931",
-          "views": 447,
-          "likes": 1
-        },
-        {
-          "text": "Still clicking buttons on @nadoHQ\n\nStill waiting for GTA 6 https://t.co/U6r5IfGcRj",
-          "id": "2117568453620236334",
-          "url": "https://x.com/devhubi4/status/2117568453620236334",
-          "views": 401,
-          "likes": 13
-        },
-        {
-          "text": "@nadoHQ 🔥🔥🔥",
-          "id": "2115828508534665570",
-          "url": "https://x.com/devhubi4/status/2115828508534665570",
-          "views": 337,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ Congrats Nado great result",
-          "id": "2114752104405332159",
-          "url": "https://x.com/devhubi4/status/2114752104405332159",
-          "views": 317,
-          "likes": 2
         }
       ]
     },
@@ -41318,6 +41325,58 @@
       ]
     },
     {
+      "id": "2063615985387474944",
+      "name": "Nado Explorer",
+      "handle": "NadoExplorer",
+      "followers": 37,
+      "avatar": "https://pbs.twimg.com/profile_images/2065471940253339648/2oz-nhDO_normal.jpg",
+      "views": 2506,
+      "likes": 54,
+      "posts": 42,
+      "mentions": 42,
+      "cashtag": 0,
+      "keyword": 42,
+      "firstPost": "Fri Jun 12 16:18:14 +0000 2026",
+      "lastPost": "Fri Dec 11 09:28:08 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@nadoHQ I know exactly who hold and trade gold 👀",
+          "id": "2087547444489867520",
+          "url": "https://x.com/NadoExplorer/status/2087547444489867520",
+          "views": 296,
+          "likes": 2
+        },
+        {
+          "text": "@nadoHQ Gg @nadoHQ That $881M 24h print pushed this week's cash rewards into the bonus tier.\n\nThe live Rewards API now shows $1.29B in weekly volume and $58.6K unlocked. Every additional dollar of eligible volume moves the pool toward the $100K cap at $2.45B. https://t.co/nXGkrbJvxe",
+          "id": "2090468403202994589",
+          "url": "https://x.com/NadoExplorer/status/2090468403202994589",
+          "views": 163,
+          "likes": 4
+        },
+        {
+          "text": "@nadoHQ Is it possible to have a tweet also I build since months on nado?",
+          "id": "2073106032595734909",
+          "url": "https://x.com/NadoExplorer/status/2073106032595734909",
+          "views": 160,
+          "likes": 3
+        },
+        {
+          "text": "@nadoHQ It will be added to the explorer in an hour",
+          "id": "2100514457663271148",
+          "url": "https://x.com/NadoExplorer/status/2100514457663271148",
+          "views": 152,
+          "likes": 0
+        },
+        {
+          "text": "@nadoHQ Points like medals",
+          "id": "2091885695031742794",
+          "url": "https://x.com/NadoExplorer/status/2091885695031742794",
+          "views": 143,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1889955212699348992",
       "name": "Propr",
       "handle": "ProprXYZ",
@@ -42219,58 +42278,6 @@
       ]
     },
     {
-      "id": "2063615985387474944",
-      "name": "Nado Explorer",
-      "handle": "NadoExplorer",
-      "followers": 36,
-      "avatar": "https://pbs.twimg.com/profile_images/2065471940253339648/2oz-nhDO_normal.jpg",
-      "views": 2441,
-      "likes": 53,
-      "posts": 41,
-      "mentions": 41,
-      "cashtag": 0,
-      "keyword": 41,
-      "firstPost": "Fri Jun 12 16:18:14 +0000 2026",
-      "lastPost": "Tue Dec 08 16:38:06 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@nadoHQ I know exactly who hold and trade gold 👀",
-          "id": "2087547444489867520",
-          "url": "https://x.com/NadoExplorer/status/2087547444489867520",
-          "views": 296,
-          "likes": 2
-        },
-        {
-          "text": "@nadoHQ Gg @nadoHQ That $881M 24h print pushed this week's cash rewards into the bonus tier.\n\nThe live Rewards API now shows $1.29B in weekly volume and $58.6K unlocked. Every additional dollar of eligible volume moves the pool toward the $100K cap at $2.45B. https://t.co/nXGkrbJvxe",
-          "id": "2090468403202994589",
-          "url": "https://x.com/NadoExplorer/status/2090468403202994589",
-          "views": 163,
-          "likes": 4
-        },
-        {
-          "text": "@nadoHQ Is it possible to have a tweet also I build since months on nado?",
-          "id": "2073106032595734909",
-          "url": "https://x.com/NadoExplorer/status/2073106032595734909",
-          "views": 160,
-          "likes": 3
-        },
-        {
-          "text": "@nadoHQ It will be added to the explorer in an hour",
-          "id": "2100514457663271148",
-          "url": "https://x.com/NadoExplorer/status/2100514457663271148",
-          "views": 152,
-          "likes": 0
-        },
-        {
-          "text": "@nadoHQ Points like medals",
-          "id": "2091885695031742794",
-          "url": "https://x.com/NadoExplorer/status/2091885695031742794",
-          "views": 143,
-          "likes": 1
-        }
-      ]
-    },
-    {
       "id": "2889498377",
       "name": "nept 🌊",
       "handle": "0xNeptun",
@@ -42297,6 +42304,58 @@
           "id": "2071735957322138061",
           "url": "https://x.com/0xNeptun/status/2071735957322138061",
           "views": 179,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1885344731225554944",
+      "name": "Investor Kcee🧑‍💼👨‍🔧🦇",
+      "handle": "Investorkce",
+      "followers": 1607,
+      "avatar": "https://pbs.twimg.com/profile_images/2123139495620997120/_ZyXbs60_normal.jpg",
+      "views": 2425,
+      "likes": 22,
+      "posts": 51,
+      "mentions": 51,
+      "cashtag": 0,
+      "keyword": 51,
+      "firstPost": "Tue Dec 09 15:08:32 +0000 2025",
+      "lastPost": "Fri Dec 11 07:40:39 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@rinneXBT @nadoHQ 😜",
+          "id": "2042517003773088214",
+          "url": "https://x.com/Investorkce/status/2042517003773088214",
+          "views": 195,
+          "likes": 0
+        },
+        {
+          "text": "@inkonchain @nadoHQ https://t.co/mkE7c4Nawy",
+          "id": "2045518318249930812",
+          "url": "https://x.com/Investorkce/status/2045518318249930812",
+          "views": 142,
+          "likes": 1
+        },
+        {
+          "text": "@nadoHQ would be showing you soon.",
+          "id": "2055902521181327426",
+          "url": "https://x.com/Investorkce/status/2055902521181327426",
+          "views": 134,
+          "likes": 0
+        },
+        {
+          "text": "@cruelhandeth @inkonchain @tydrohq @nadoHQ 👀",
+          "id": "2042001855794790590",
+          "url": "https://x.com/Investorkce/status/2042001855794790590",
+          "views": 115,
+          "likes": 1
+        },
+        {
+          "text": "@nadoHQ It's time 🤗",
+          "id": "2009315206078583225",
+          "url": "https://x.com/Investorkce/status/2009315206078583225",
+          "views": 109,
           "likes": 0
         }
       ]
@@ -43168,58 +43227,6 @@
       ]
     },
     {
-      "id": "1885344731225554944",
-      "name": "Investor Kcee🧑‍💼👨‍🔧🦇",
-      "handle": "Investorkce",
-      "followers": 1637,
-      "avatar": "https://pbs.twimg.com/profile_images/2123139495620997120/_ZyXbs60_normal.jpg",
-      "views": 2354,
-      "likes": 21,
-      "posts": 50,
-      "mentions": 50,
-      "cashtag": 0,
-      "keyword": 50,
-      "firstPost": "Tue Dec 09 15:08:32 +0000 2025",
-      "lastPost": "Sat Nov 21 18:17:29 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@rinneXBT @nadoHQ 😜",
-          "id": "2042517003773088214",
-          "url": "https://x.com/Investorkce/status/2042517003773088214",
-          "views": 195,
-          "likes": 0
-        },
-        {
-          "text": "@inkonchain @nadoHQ https://t.co/mkE7c4Nawy",
-          "id": "2045518318249930812",
-          "url": "https://x.com/Investorkce/status/2045518318249930812",
-          "views": 142,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ would be showing you soon.",
-          "id": "2055902521181327426",
-          "url": "https://x.com/Investorkce/status/2055902521181327426",
-          "views": 134,
-          "likes": 0
-        },
-        {
-          "text": "@cruelhandeth @inkonchain @tydrohq @nadoHQ 👀",
-          "id": "2042001855794790590",
-          "url": "https://x.com/Investorkce/status/2042001855794790590",
-          "views": 115,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ It's time 🤗",
-          "id": "2009315206078583225",
-          "url": "https://x.com/Investorkce/status/2009315206078583225",
-          "views": 109,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1548189605593501696",
       "name": "IRU 💜 MONAD ♨️⭐️⭐️⭐️ 🪸 🌕 | ETHGas ⛽",
       "handle": "akimai0706",
@@ -44031,6 +44038,58 @@
       ]
     },
     {
+      "id": "1926218580330160129",
+      "name": "Cryptoradarnub",
+      "handle": "Cryptoradar_hub",
+      "followers": 63,
+      "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg",
+      "views": 2293,
+      "likes": 216,
+      "posts": 92,
+      "mentions": 92,
+      "cashtag": 0,
+      "keyword": 92,
+      "firstPost": "Mon Jul 27 18:44:05 +0000 2026",
+      "lastPost": "Fri Dec 11 14:52:37 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@nadoHQ  just added 3 new perps \n\n$CIRCLE — Circle, the issuer of USDC\n$EIGEN — EigenLayer, Ethereum’s restaking protocol\n$NBIS — Nebius, AI cloud infrastructure\n\n2 equities. 1 token. Same margin system.\n\nThe perps catalog keeps getting more interesting \n\nWhich one are you trading first? \nhttps://t.co/sSXtMWeGrj",
+          "id": "2088224609455751423",
+          "url": "https://x.com/Cryptoradar_hub/status/2088224609455751423",
+          "views": 140,
+          "likes": 4
+        },
+        {
+          "text": "Opened a trade on $SPCX on @nadoHQ .\n\nTomorrow, 911.5 million shares held by employees and early investors will be unlocked—there’s going to be significant downward pressure on the price.\n\nI trade specifically on Nado: it’s convenient, plus I’m farming the airdrop, and right now you get a 4x multiplier on points for trading stocks.\nhttps://t.co/sSXtMWeGrj\nHow are you farming the airdrop on Nado?",
+          "id": "2085067604524237052",
+          "url": "https://x.com/Cryptoradar_hub/status/2085067604524237052",
+          "views": 81,
+          "likes": 2
+        },
+        {
+          "text": "@nadoHQ  adds SOXL-PERP: another way to trade the AI semiconductor sector!\n\nThe AI boom continues to put the semiconductor industry in the spotlight. From chips and processors to the infrastructure powering AI, this sector has become one of the most closely watched areas of the market.\n\nNow Nado is bringing SOXL-PERP to its platform.\n\nWhat makes this market interesting?\n\n Long or Short — trade both upward and downward market movements.\n\n Up to 10x leverage — get greater exposure with a smaller amount of capital, while taking on higher risk.\n\n AI supply chain exposure — trade the semiconductor sector through a single perpetual contract instead of choosing individual companies.\n\nHere's an important detail: SOXL is already a 3x leveraged ETF designed to deliver 3x the DAILY performance of its underlying semiconductor index.\n\nThat makes SOXL-PERP a particularly volatile instrument, where market movements can create both significant opportunities and significant losses.\n\nNado continues expanding beyond traditional crypto markets, bringing more TradFi assets and new trading opportunities into its ecosystem.\n\nMore markets. More strategies. More ways to trade.\n\nWhat market should Nado bring next?",
+          "id": "2128233245913575774",
+          "url": "https://x.com/Cryptoradar_hub/status/2128233245913575774",
+          "views": 72,
+          "likes": 2
+        },
+        {
+          "text": "Something around @nadoHQ  is starting to get more and more interesting \n\nNado has Points, as well as NFTs in the Ink ecosystem. The exact details about future rewards or a potential airdrop are still unknown — and there is no official confirmation of a TGE either.\n\nBut several interesting things are happening at the same time:\n\n• Nado NFTs have started showing stronger activity\n• the overall market is waking up\n• the current Nado Epoch is getting closer to the end\n• activity around the project seems to be increasing\n\nDoes this mean a TGE or airdrop is coming soon?\n\nFor now, it’s just speculation. I definitely wouldn’t call it confirmed alpha.\n\nBut if you’re farming Nado Points, this is probably a good time to pay closer attention.\n\nI’d turn the notifications all the way up \n\nBecause if @nadoHQ  is preparing something big, you don’t want to miss the moment.\n\nA little extra activity probably won’t hurt \n\nI’ll leave the link below in case anyone needs it.\n\nIf you’re farming Nado, now might be a good time to keep an eye on it:\nhttps://t.co/sSXtMWeGrj",
+          "id": "2091539842609922238",
+          "url": "https://x.com/Cryptoradar_hub/status/2091539842609922238",
+          "views": 54,
+          "likes": 4
+        },
+        {
+          "text": "@nadoHQ  never stops surprising.\n\nEvery update feels like a big step forward.\n\nNado is now introducing its first social features. You can create your own username or let Nado generate one for you.\n\nEach subaccount can also have its own username and privacy settings.\n\nFor the next 48 hours, eligible users also have a chance to receive a Templars of the Storm NFT.\n\nNado is moving like a train, and the last wagon is closing soon.\n\nAre you still thinking about whether to jump in?\n  \nhttps://t.co/sSXtMWeGrj",
+          "id": "2093000895399088196",
+          "url": "https://x.com/Cryptoradar_hub/status/2093000895399088196",
+          "views": 48,
+          "likes": 3
+        }
+      ]
+    },
+    {
       "id": "1760894797110276097",
       "name": "🔴 I_Research_Shitters",
       "handle": "i_r_s8",
@@ -44131,58 +44190,6 @@
           "url": "https://x.com/DigitMission/status/2011032313787007281",
           "views": 122,
           "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1926218580330160129",
-      "name": "Cryptoradarnub",
-      "handle": "Cryptoradar_hub",
-      "followers": 61,
-      "avatar": "https://pbs.twimg.com/profile_images/1973886064537337856/NwRfgV1x_normal.jpg",
-      "views": 2277,
-      "likes": 214,
-      "posts": 91,
-      "mentions": 91,
-      "cashtag": 0,
-      "keyword": 91,
-      "firstPost": "Mon Jul 27 18:44:05 +0000 2026",
-      "lastPost": "Wed Dec 09 10:00:24 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@nadoHQ  just added 3 new perps \n\n$CIRCLE — Circle, the issuer of USDC\n$EIGEN — EigenLayer, Ethereum’s restaking protocol\n$NBIS — Nebius, AI cloud infrastructure\n\n2 equities. 1 token. Same margin system.\n\nThe perps catalog keeps getting more interesting \n\nWhich one are you trading first? \nhttps://t.co/sSXtMWeGrj",
-          "id": "2088224609455751423",
-          "url": "https://x.com/Cryptoradar_hub/status/2088224609455751423",
-          "views": 140,
-          "likes": 4
-        },
-        {
-          "text": "Opened a trade on $SPCX on @nadoHQ .\n\nTomorrow, 911.5 million shares held by employees and early investors will be unlocked—there’s going to be significant downward pressure on the price.\n\nI trade specifically on Nado: it’s convenient, plus I’m farming the airdrop, and right now you get a 4x multiplier on points for trading stocks.\nhttps://t.co/sSXtMWeGrj\nHow are you farming the airdrop on Nado?",
-          "id": "2085067604524237052",
-          "url": "https://x.com/Cryptoradar_hub/status/2085067604524237052",
-          "views": 81,
-          "likes": 2
-        },
-        {
-          "text": "@nadoHQ  adds SOXL-PERP: another way to trade the AI semiconductor sector!\n\nThe AI boom continues to put the semiconductor industry in the spotlight. From chips and processors to the infrastructure powering AI, this sector has become one of the most closely watched areas of the market.\n\nNow Nado is bringing SOXL-PERP to its platform.\n\nWhat makes this market interesting?\n\n Long or Short — trade both upward and downward market movements.\n\n Up to 10x leverage — get greater exposure with a smaller amount of capital, while taking on higher risk.\n\n AI supply chain exposure — trade the semiconductor sector through a single perpetual contract instead of choosing individual companies.\n\nHere's an important detail: SOXL is already a 3x leveraged ETF designed to deliver 3x the DAILY performance of its underlying semiconductor index.\n\nThat makes SOXL-PERP a particularly volatile instrument, where market movements can create both significant opportunities and significant losses.\n\nNado continues expanding beyond traditional crypto markets, bringing more TradFi assets and new trading opportunities into its ecosystem.\n\nMore markets. More strategies. More ways to trade.\n\nWhat market should Nado bring next?",
-          "id": "2128233245913575774",
-          "url": "https://x.com/Cryptoradar_hub/status/2128233245913575774",
-          "views": 72,
-          "likes": 2
-        },
-        {
-          "text": "Something around @nadoHQ  is starting to get more and more interesting \n\nNado has Points, as well as NFTs in the Ink ecosystem. The exact details about future rewards or a potential airdrop are still unknown — and there is no official confirmation of a TGE either.\n\nBut several interesting things are happening at the same time:\n\n• Nado NFTs have started showing stronger activity\n• the overall market is waking up\n• the current Nado Epoch is getting closer to the end\n• activity around the project seems to be increasing\n\nDoes this mean a TGE or airdrop is coming soon?\n\nFor now, it’s just speculation. I definitely wouldn’t call it confirmed alpha.\n\nBut if you’re farming Nado Points, this is probably a good time to pay closer attention.\n\nI’d turn the notifications all the way up \n\nBecause if @nadoHQ  is preparing something big, you don’t want to miss the moment.\n\nA little extra activity probably won’t hurt \n\nI’ll leave the link below in case anyone needs it.\n\nIf you’re farming Nado, now might be a good time to keep an eye on it:\nhttps://t.co/sSXtMWeGrj",
-          "id": "2091539842609922238",
-          "url": "https://x.com/Cryptoradar_hub/status/2091539842609922238",
-          "views": 54,
-          "likes": 4
-        },
-        {
-          "text": "@nadoHQ  never stops surprising.\n\nEvery update feels like a big step forward.\n\nNado is now introducing its first social features. You can create your own username or let Nado generate one for you.\n\nEach subaccount can also have its own username and privacy settings.\n\nFor the next 48 hours, eligible users also have a chance to receive a Templars of the Storm NFT.\n\nNado is moving like a train, and the last wagon is closing soon.\n\nAre you still thinking about whether to jump in?\n  \nhttps://t.co/sSXtMWeGrj",
-          "id": "2093000895399088196",
-          "url": "https://x.com/Cryptoradar_hub/status/2093000895399088196",
-          "views": 48,
-          "likes": 3
         }
       ]
     },
@@ -84206,6 +84213,58 @@
       ]
     },
     {
+      "id": "1542938965828829186",
+      "name": "Oluwaseun.Ink",
+      "handle": "OluwaseunEmme",
+      "followers": 186,
+      "avatar": "https://pbs.twimg.com/profile_images/2009909020883140608/oWTRKiBK_normal.jpg",
+      "views": 953,
+      "likes": 10,
+      "posts": 13,
+      "mentions": 13,
+      "cashtag": 0,
+      "keyword": 13,
+      "firstPost": "Sun Feb 22 17:35:51 +0000 2026",
+      "lastPost": "Fri Dec 11 07:32:14 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@rinneXBT @nadoHQ Funny, just proposed allo by the community and it isn't even for Nado",
+          "id": "2042566755529179625",
+          "url": "https://x.com/OluwaseunEmme/status/2042566755529179625",
+          "views": 163,
+          "likes": 0
+        },
+        {
+          "text": "@nadoHQ Eye of the seeker next?",
+          "id": "2097410833341153734",
+          "url": "https://x.com/OluwaseunEmme/status/2097410833341153734",
+          "views": 112,
+          "likes": 0
+        },
+        {
+          "text": "@OG_Branxi @rinneXBT @nadoHQ 2% allocated",
+          "id": "2032853158360215946",
+          "url": "https://x.com/OluwaseunEmme/status/2032853158360215946",
+          "views": 96,
+          "likes": 0
+        },
+        {
+          "text": "@0x_snatch @inkonchain @nadoHQ @tydrohq $INK will win...God's fav chain.",
+          "id": "2131290949397463461",
+          "url": "https://x.com/OluwaseunEmme/status/2131290949397463461",
+          "views": 96,
+          "likes": 2
+        },
+        {
+          "text": "@karthicrypto99 @inkonchain @tydrohq @nadoHQ @itsgleninnit Ink is here already",
+          "id": "2088539299067117867",
+          "url": "https://x.com/OluwaseunEmme/status/2088539299067117867",
+          "views": 86,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1853298809562165248",
       "name": "Olli Maki 🧪",
       "handle": "Olli_Maktas",
@@ -86031,6 +86090,58 @@
       ]
     },
     {
+      "id": "2547329203",
+      "name": "AKAZA",
+      "handle": "skkhatkar8",
+      "followers": 948,
+      "avatar": "https://pbs.twimg.com/profile_images/2099488900242923520/pH41q9L8_normal.jpg",
+      "views": 937,
+      "likes": 10,
+      "posts": 15,
+      "mentions": 15,
+      "cashtag": 0,
+      "keyword": 15,
+      "firstPost": "Fri Mar 20 13:04:51 +0000 2026",
+      "lastPost": "Fri Dec 11 09:43:50 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@muarmemuar @HyperliquidX @Aster_DEX @Lighter_xyz @nadoHQ @OfficialApeXdex @extendedapp @variational_io Variational-Community 😂",
+          "id": "2073988613810094338",
+          "url": "https://x.com/skkhatkar8/status/2073988613810094338",
+          "views": 244,
+          "likes": 0
+        },
+        {
+          "text": "@0x_Saeed @Peter_rock07 @tradexyz @Dreamcash @lighter @grvt_io @edgex @variational_io @extendedapp @nadoHQ @hibachi_xyz @tradehotstuff Variational next hyperliqud",
+          "id": "2068717528357232961",
+          "url": "https://x.com/skkhatkar8/status/2068717528357232961",
+          "views": 173,
+          "likes": 1
+        },
+        {
+          "text": "@deTEfabulaNar_ @risextrade @reya_xyz @miracletrade @grvt_io @variational_io @extendedapp @StandX_Official @pacifica_fi @nadoHQ @hibachi_xyz @ostium when Vari tge",
+          "id": "2049468896789643676",
+          "url": "https://x.com/skkhatkar8/status/2049468896789643676",
+          "views": 71,
+          "likes": 2
+        },
+        {
+          "text": "@Absoluto92 @variational_io @nadoHQ @dango Give me rise X code",
+          "id": "2062068543345357082",
+          "url": "https://x.com/skkhatkar8/status/2062068543345357082",
+          "views": 68,
+          "likes": 1
+        },
+        {
+          "text": "@CaIIMeMax @muarmemuar @variational_io @01Exchange @tread_fi @extendedapp @nadoHQ @pacifica_fi @etherealdex @DecibelTrade @tradehotstuff @grvt_io @hibachi_xyz 100M fdv  on polymarket calculate your point value 500-1000$",
+          "id": "2043687403261669860",
+          "url": "https://x.com/skkhatkar8/status/2043687403261669860",
+          "views": 65,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1176313487984930816",
       "name": "Patrick Collins",
       "handle": "PatrickAlphaC",
@@ -87265,58 +87376,6 @@
           "id": "2018572103591854267",
           "url": "https://x.com/Xesseya/status/2018572103591854267",
           "views": 43,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "2547329203",
-      "name": "AKAZA",
-      "handle": "skkhatkar8",
-      "followers": 895,
-      "avatar": "https://pbs.twimg.com/profile_images/2099488900242923520/pH41q9L8_normal.jpg",
-      "views": 917,
-      "likes": 8,
-      "posts": 14,
-      "mentions": 14,
-      "cashtag": 0,
-      "keyword": 14,
-      "firstPost": "Fri Mar 20 13:04:51 +0000 2026",
-      "lastPost": "Tue Oct 06 06:31:57 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@muarmemuar @HyperliquidX @Aster_DEX @Lighter_xyz @nadoHQ @OfficialApeXdex @extendedapp @variational_io Variational-Community 😂",
-          "id": "2073988613810094338",
-          "url": "https://x.com/skkhatkar8/status/2073988613810094338",
-          "views": 244,
-          "likes": 0
-        },
-        {
-          "text": "@0x_Saeed @Peter_rock07 @tradexyz @Dreamcash @lighter @grvt_io @edgex @variational_io @extendedapp @nadoHQ @hibachi_xyz @tradehotstuff Variational next hyperliqud",
-          "id": "2068717528357232961",
-          "url": "https://x.com/skkhatkar8/status/2068717528357232961",
-          "views": 173,
-          "likes": 1
-        },
-        {
-          "text": "@deTEfabulaNar_ @risextrade @reya_xyz @miracletrade @grvt_io @variational_io @extendedapp @StandX_Official @pacifica_fi @nadoHQ @hibachi_xyz @ostium when Vari tge",
-          "id": "2049468896789643676",
-          "url": "https://x.com/skkhatkar8/status/2049468896789643676",
-          "views": 71,
-          "likes": 2
-        },
-        {
-          "text": "@Absoluto92 @variational_io @nadoHQ @dango Give me rise X code",
-          "id": "2062068543345357082",
-          "url": "https://x.com/skkhatkar8/status/2062068543345357082",
-          "views": 68,
-          "likes": 1
-        },
-        {
-          "text": "@CaIIMeMax @muarmemuar @variational_io @01Exchange @tread_fi @extendedapp @nadoHQ @pacifica_fi @etherealdex @DecibelTrade @tradehotstuff @grvt_io @hibachi_xyz 100M fdv  on polymarket calculate your point value 500-1000$",
-          "id": "2043687403261669860",
-          "url": "https://x.com/skkhatkar8/status/2043687403261669860",
-          "views": 65,
           "likes": 0
         }
       ]
@@ -90785,6 +90844,58 @@
       ]
     },
     {
+      "id": "1335857816825892864",
+      "name": "M M 💹 🧲",
+      "handle": "Hoffer45885773",
+      "followers": 364,
+      "avatar": "https://pbs.twimg.com/profile_images/1567175385334398977/vFpn9OQ8_normal.jpg",
+      "views": 868,
+      "likes": 5,
+      "posts": 8,
+      "mentions": 8,
+      "cashtag": 0,
+      "keyword": 8,
+      "firstPost": "Wed Jan 14 18:57:22 +0000 2026",
+      "lastPost": "Fri Dec 11 17:34:36 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@SipaAirdrop @nadoHQ basically with your scenario,it wasnt worth farming,since you are locked out of your funds 8 months for a 2x",
+          "id": "2013993388278784400",
+          "url": "https://x.com/Hoffer45885773/status/2013993388278784400",
+          "views": 222,
+          "likes": 2
+        },
+        {
+          "text": "@krakenfx The biggest one was from you to me,thru @nadoHQ as a private alpha \"washtrader\".",
+          "id": "2017354188267630620",
+          "url": "https://x.com/Hoffer45885773/status/2017354188267630620",
+          "views": 205,
+          "likes": 0
+        },
+        {
+          "text": "@muarmemuar @nadoHQ Its kinda over for nado ngl, disappointed in the team since they are backed by kraken. From inception they fucked it up like they are 60 years old boomers coming from tradfi.",
+          "id": "2069123363834909151",
+          "url": "https://x.com/Hoffer45885773/status/2069123363834909151",
+          "views": 170,
+          "likes": 1
+        },
+        {
+          "text": "@nadoHQ Alpha users still not unrugged,won't touch this anymore.",
+          "id": "2057705785694490756",
+          "url": "https://x.com/Hoffer45885773/status/2057705785694490756",
+          "views": 114,
+          "likes": 0
+        },
+        {
+          "text": "@rinne_hl @Lighter_xyz @HyperliquidX @extendedapp @variational_io @nadoHQ Nado tokenomics not even out lil bro",
+          "id": "2011512987043905905",
+          "url": "https://x.com/Hoffer45885773/status/2011512987043905905",
+          "views": 81,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1517948122865049601",
       "name": "BTCClock | Memory of Price",
       "handle": "TheBTCClock",
@@ -91304,58 +91415,6 @@
       ]
     },
     {
-      "id": "1542938965828829186",
-      "name": "Oluwaseun.Ink.Ł",
-      "handle": "OluwaseunEmme",
-      "followers": 175,
-      "avatar": "https://pbs.twimg.com/profile_images/2009909020883140608/oWTRKiBK_normal.jpg",
-      "views": 857,
-      "likes": 8,
-      "posts": 12,
-      "mentions": 12,
-      "cashtag": 0,
-      "keyword": 12,
-      "firstPost": "Sun Feb 22 17:35:51 +0000 2026",
-      "lastPost": "Wed Sep 23 16:56:11 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@rinneXBT @nadoHQ Funny, just proposed allo by the community and it isn't even for Nado",
-          "id": "2042566755529179625",
-          "url": "https://x.com/OluwaseunEmme/status/2042566755529179625",
-          "views": 163,
-          "likes": 0
-        },
-        {
-          "text": "@nadoHQ Eye of the seeker next?",
-          "id": "2097410833341153734",
-          "url": "https://x.com/OluwaseunEmme/status/2097410833341153734",
-          "views": 112,
-          "likes": 0
-        },
-        {
-          "text": "@OG_Branxi @rinneXBT @nadoHQ 2% allocated",
-          "id": "2032853158360215946",
-          "url": "https://x.com/OluwaseunEmme/status/2032853158360215946",
-          "views": 96,
-          "likes": 0
-        },
-        {
-          "text": "@karthicrypto99 @inkonchain @tydrohq @nadoHQ @itsgleninnit Ink is here already",
-          "id": "2088539299067117867",
-          "url": "https://x.com/OluwaseunEmme/status/2088539299067117867",
-          "views": 86,
-          "likes": 1
-        },
-        {
-          "text": "@prismnav @opensea @Quotrons404 @nadoHQ @inkonchainNFT @inkonchain @arjunsethi @itsgleninnit @digitalcolle @Tma_420 @cruelhandeth @Jackisnotinabox Eye of the seeker has less than 10k volume and got verified.",
-          "id": "2093973595554812037",
-          "url": "https://x.com/OluwaseunEmme/status/2093973595554812037",
-          "views": 85,
-          "likes": 2
-        }
-      ]
-    },
-    {
       "id": "43680439",
       "name": "Сеntrifugе Foundation",
       "handle": "centrifegefond",
@@ -91503,58 +91562,6 @@
           "id": "2047283610227560911",
           "url": "https://x.com/neyshaat/status/2047283610227560911",
           "views": 77,
-          "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1335857816825892864",
-      "name": "M M 💹 🧲",
-      "handle": "Hoffer45885773",
-      "followers": 387,
-      "avatar": "https://pbs.twimg.com/profile_images/1567175385334398977/vFpn9OQ8_normal.jpg",
-      "views": 855,
-      "likes": 4,
-      "posts": 7,
-      "mentions": 7,
-      "cashtag": 0,
-      "keyword": 7,
-      "firstPost": "Wed Jan 14 18:57:22 +0000 2026",
-      "lastPost": "Mon Jun 22 18:20:27 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@SipaAirdrop @nadoHQ basically with your scenario,it wasnt worth farming,since you are locked out of your funds 8 months for a 2x",
-          "id": "2013993388278784400",
-          "url": "https://x.com/Hoffer45885773/status/2013993388278784400",
-          "views": 222,
-          "likes": 2
-        },
-        {
-          "text": "@krakenfx The biggest one was from you to me,thru @nadoHQ as a private alpha \"washtrader\".",
-          "id": "2017354188267630620",
-          "url": "https://x.com/Hoffer45885773/status/2017354188267630620",
-          "views": 205,
-          "likes": 0
-        },
-        {
-          "text": "@muarmemuar @nadoHQ Its kinda over for nado ngl, disappointed in the team since they are backed by kraken. From inception they fucked it up like they are 60 years old boomers coming from tradfi.",
-          "id": "2069123363834909151",
-          "url": "https://x.com/Hoffer45885773/status/2069123363834909151",
-          "views": 170,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ Alpha users still not unrugged,won't touch this anymore.",
-          "id": "2057705785694490756",
-          "url": "https://x.com/Hoffer45885773/status/2057705785694490756",
-          "views": 114,
-          "likes": 0
-        },
-        {
-          "text": "@rinne_hl @Lighter_xyz @HyperliquidX @extendedapp @variational_io @nadoHQ Nado tokenomics not even out lil bro",
-          "id": "2011512987043905905",
-          "url": "https://x.com/Hoffer45885773/status/2011512987043905905",
-          "views": 81,
           "likes": 1
         }
       ]
@@ -121984,6 +121991,58 @@
       ]
     },
     {
+      "id": "1888810791291498496",
+      "name": "Phạm Hà.ink🫟",
+      "handle": "btc16101",
+      "followers": 917,
+      "avatar": "https://pbs.twimg.com/profile_images/2123095123689144320/VlhP7GWo_normal.jpg",
+      "views": 572,
+      "likes": 9,
+      "posts": 15,
+      "mentions": 15,
+      "cashtag": 0,
+      "keyword": 15,
+      "firstPost": "Mon Mar 02 02:22:02 +0000 2026",
+      "lastPost": "Fri Dec 11 17:11:08 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@nadoHQ gNado https://t.co/zD4giIDFHg",
+          "id": "2123088016436850910",
+          "url": "https://x.com/btc16101/status/2123088016436850910",
+          "views": 139,
+          "likes": 1
+        },
+        {
+          "text": "@tnolin @nadoHQ People with a large amount of capital always seem to be favored in any situation. Small users like me are probably easily forgotten, anyway still expect something from .. 🫟",
+          "id": "2123817362634027147",
+          "url": "https://x.com/btc16101/status/2123817362634027147",
+          "views": 135,
+          "likes": 3
+        },
+        {
+          "text": "@inkonchain @nadoHQ 🫟 https://t.co/Jhn2G2cq5I",
+          "id": "2123112877825638895",
+          "url": "https://x.com/btc16101/status/2123112877825638895",
+          "views": 78,
+          "likes": 0
+        },
+        {
+          "text": "@nadoHQ This year has been quite difficult for me to achieve the goals I started with INK in 2024. I'm quite sad because I no longer have enough capital to operate effectively :(",
+          "id": "2050269135364612344",
+          "url": "https://x.com/btc16101/status/2050269135364612344",
+          "views": 56,
+          "likes": 1
+        },
+        {
+          "text": "@nadoHQ Gnado 🫡",
+          "id": "2051317792717279493",
+          "url": "https://x.com/btc16101/status/2051317792717279493",
+          "views": 32,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1644314628879536128",
       "name": "ege.eth",
       "handle": "cryptoegeo",
@@ -124411,58 +124470,6 @@
           "id": "2000119661124591664",
           "url": "https://x.com/little_sukoyaka/status/2000119661124591664",
           "views": 556,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1888810791291498496",
-      "name": "Phạm Hà.ink🫟",
-      "handle": "btc16101",
-      "followers": 923,
-      "avatar": "https://pbs.twimg.com/profile_images/2123095123689144320/VlhP7GWo_normal.jpg",
-      "views": 556,
-      "likes": 9,
-      "posts": 14,
-      "mentions": 14,
-      "cashtag": 0,
-      "keyword": 14,
-      "firstPost": "Mon Mar 02 02:22:02 +0000 2026",
-      "lastPost": "Sat Nov 21 07:08:25 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@nadoHQ gNado https://t.co/zD4giIDFHg",
-          "id": "2123088016436850910",
-          "url": "https://x.com/btc16101/status/2123088016436850910",
-          "views": 139,
-          "likes": 1
-        },
-        {
-          "text": "@tnolin @nadoHQ People with a large amount of capital always seem to be favored in any situation. Small users like me are probably easily forgotten, anyway still expect something from .. 🫟",
-          "id": "2123817362634027147",
-          "url": "https://x.com/btc16101/status/2123817362634027147",
-          "views": 135,
-          "likes": 3
-        },
-        {
-          "text": "@inkonchain @nadoHQ 🫟 https://t.co/Jhn2G2cq5I",
-          "id": "2123112877825638895",
-          "url": "https://x.com/btc16101/status/2123112877825638895",
-          "views": 78,
-          "likes": 0
-        },
-        {
-          "text": "@nadoHQ This year has been quite difficult for me to achieve the goals I started with INK in 2024. I'm quite sad because I no longer have enough capital to operate effectively :(",
-          "id": "2050269135364612344",
-          "url": "https://x.com/btc16101/status/2050269135364612344",
-          "views": 56,
-          "likes": 1
-        },
-        {
-          "text": "@nadoHQ Gnado 🫡",
-          "id": "2051317792717279493",
-          "url": "https://x.com/btc16101/status/2051317792717279493",
-          "views": 32,
           "likes": 0
         }
       ]
@@ -145992,6 +145999,58 @@
           "url": "https://x.com/0xWassie/status/2011780954117828831",
           "views": 38,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1380472121948798977",
+      "name": "Trader—汤老湿.XTEN（主打交易，提升段位中）",
+      "handle": "PerpTraderKing",
+      "followers": 543,
+      "avatar": "https://pbs.twimg.com/profile_images/2039218175016075264/6eEQj-to_normal.jpg",
+      "views": 441,
+      "likes": 5,
+      "posts": 7,
+      "mentions": 7,
+      "cashtag": 0,
+      "keyword": 7,
+      "firstPost": "Sat Sep 12 13:06:50 +0000 2026",
+      "lastPost": "Fri Dec 11 08:19:39 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@0x_snatch @nadoHQ @tydrohq @inkonchain how about mine？ https://t.co/1FEoicqdyW",
+          "id": "2114991512236998698",
+          "url": "https://x.com/PerpTraderKing/status/2114991512236998698",
+          "views": 177,
+          "likes": 1
+        },
+        {
+          "text": "@Jackisnotinabox @nadoHQ 现在最需要做的难道不应该是tge吗？积分兑现吗？",
+          "id": "2131302881601180032",
+          "url": "https://x.com/PerpTraderKing/status/2131302881601180032",
+          "views": 98,
+          "likes": 0
+        },
+        {
+          "text": "@zaijin338191 @nadoHQ 15000+的积分和两个nft能吃点肉吗",
+          "id": "2127940247699034321",
+          "url": "https://x.com/PerpTraderKing/status/2127940247699034321",
+          "views": 58,
+          "likes": 2
+        },
+        {
+          "text": "@nadoHQ LFG https://t.co/M5DNHlRI63",
+          "id": "2100407966302384363",
+          "url": "https://x.com/PerpTraderKing/status/2100407966302384363",
+          "views": 46,
+          "likes": 0
+        },
+        {
+          "text": "@hol_0x_ @HyperliquidX @variational_io @Lighter_xyz @Aster_DEX @edgeX_exchange @grvt_io @pacifica_fi @extendedapp @nadoHQ @GMX_IO @JupiterExchange @dYdX 8",
+          "id": "2122586082797903948",
+          "url": "https://x.com/PerpTraderKing/status/2122586082797903948",
+          "views": 37,
+          "likes": 1
         }
       ]
     },
@@ -173205,58 +173264,6 @@
           "id": "2006034336508760147",
           "url": "https://x.com/riskmaxxing/status/2006034336508760147",
           "views": 24,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1380472121948798977",
-      "name": "Trader—汤老湿.XTEN（主打交易，提升段位中）",
-      "handle": "PerpTraderKing",
-      "followers": 536,
-      "avatar": "https://pbs.twimg.com/profile_images/2039218175016075264/6eEQj-to_normal.jpg",
-      "views": 343,
-      "likes": 5,
-      "posts": 6,
-      "mentions": 6,
-      "cashtag": 0,
-      "keyword": 6,
-      "firstPost": "Sat Sep 12 13:06:50 +0000 2026",
-      "lastPost": "Wed Dec 02 01:37:44 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@0x_snatch @nadoHQ @tydrohq @inkonchain how about mine？ https://t.co/1FEoicqdyW",
-          "id": "2114991512236998698",
-          "url": "https://x.com/PerpTraderKing/status/2114991512236998698",
-          "views": 177,
-          "likes": 1
-        },
-        {
-          "text": "@zaijin338191 @nadoHQ 15000+的积分和两个nft能吃点肉吗",
-          "id": "2127940247699034321",
-          "url": "https://x.com/PerpTraderKing/status/2127940247699034321",
-          "views": 58,
-          "likes": 2
-        },
-        {
-          "text": "@nadoHQ LFG https://t.co/M5DNHlRI63",
-          "id": "2100407966302384363",
-          "url": "https://x.com/PerpTraderKing/status/2100407966302384363",
-          "views": 46,
-          "likes": 0
-        },
-        {
-          "text": "@hol_0x_ @HyperliquidX @variational_io @Lighter_xyz @Aster_DEX @edgeX_exchange @grvt_io @pacifica_fi @extendedapp @nadoHQ @GMX_IO @JupiterExchange @dYdX 8",
-          "id": "2122586082797903948",
-          "url": "https://x.com/PerpTraderKing/status/2122586082797903948",
-          "views": 37,
-          "likes": 1
-        },
-        {
-          "text": "@hol_0x_ @HyperliquidX @variational_io @Lighter_xyz @Aster_DEX @edgeX_exchange @grvt_io @pacifica_fi @extendedapp @nadoHQ @GMX_IO @JupiterExchange @dYdX nononno\njust some months",
-          "id": "2122872367517200504",
-          "url": "https://x.com/PerpTraderKing/status/2122872367517200504",
-          "views": 19,
           "likes": 0
         }
       ]
@@ -405533,6 +405540,37 @@
       ]
     },
     {
+      "id": "1760772904160268288",
+      "name": "AUTO",
+      "handle": "blqtantly",
+      "followers": 470,
+      "avatar": "https://pbs.twimg.com/profile_images/2125995503586258944/6v5d0v2a_normal.jpg",
+      "views": 59,
+      "likes": 3,
+      "posts": 2,
+      "mentions": 2,
+      "cashtag": 0,
+      "keyword": 2,
+      "firstPost": "Fri Dec 11 13:20:11 +0000 2026",
+      "lastPost": "Fri Dec 11 14:22:19 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@InkHubHQ_ @inkonchain @Quotrons404 @nadoHQ @WiredonInk @0x_snatch @boi_market @Brokers_on_Ink @RektInk @ThinkersClub_ @otomate_trade Thinking",
+          "id": "2131394150935253425",
+          "url": "https://x.com/blqtantly/status/2131394150935253425",
+          "views": 39,
+          "likes": 3
+        },
+        {
+          "text": "@0x_snatch @inkonchain @nadoHQ @tydrohq damn that's hella bullish",
+          "id": "2131378515073454408",
+          "url": "https://x.com/blqtantly/status/2131378515073454408",
+          "views": 20,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1771150773641969664",
       "name": "AI Viber",
       "handle": "0xnofomoclub",
@@ -432478,6 +432516,30 @@
           "text": "@0xsstat @HyperliquidX @Lighter_xyz @Aster_DEX @variational_io @grvt_io @extendedapp @pacifica_fi @edgeX_exchange @nadoHQ @reya_xyz @hibachi_xyz @Bulletxyz @QFEX @Antarctic_ex count velio in🙋",
           "id": "2130214627728675127",
           "url": "https://x.com/Velio_xyz/status/2130214627728675127",
+          "views": 48,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1734171638030340096",
+      "name": "Mr Talha",
+      "handle": "mr_talha0",
+      "followers": 24,
+      "avatar": "https://pbs.twimg.com/profile_images/2109747273408434176/4HrIVogd_normal.jpg",
+      "views": 48,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 1,
+      "firstPost": "Fri Dec 11 12:51:05 +0000 2026",
+      "lastPost": "Fri Dec 11 12:51:05 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@XYZCryptos @variational_io @jumperapp @inkonchain @nadoHQ @pacifica_fi @soneium @sodex_official @OndoPerps @CashmereLabs @XYZCryptos\nBrother pichly 2 weeks se Mery sath issue chal rha hai titan exchange k points significantly drop ho gye hain, week 9 mein 104 aur ab week 10 Mein 102 points Mgr phly 700-900 points aty thy every week, meri activity same phly Jesi hai, phir kya issue ho skta hai??",
+          "id": "2131371189738279096",
+          "url": "https://x.com/mr_talha0/status/2131371189738279096",
           "views": 48,
           "likes": 0
         }
@@ -526703,6 +526765,30 @@
           "url": "https://x.com/Ryski/status/2130299053854576720",
           "views": 22,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "2087671530239012864",
+      "name": "Lantern",
+      "handle": "kettlegrim11",
+      "followers": 1,
+      "avatar": "https://pbs.twimg.com/profile_images/2123932258352480256/7uNWpdww_normal.jpg",
+      "views": 22,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "cashtag": 0,
+      "keyword": 1,
+      "firstPost": "Fri Dec 11 00:17:11 +0000 2026",
+      "lastPost": "Fri Dec 11 00:17:11 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@InkHubHQ_ @inkonchain @Quotrons404 @nadoHQ @WiredonInk @0x_snatch @boi_market @Brokers_on_Ink @RektInk @ThinkersClub_ @otomate_trade Brokers here and they are clutching like never before ! Very mission critical",
+          "id": "2131181466633576903",
+          "url": "https://x.com/kettlegrim11/status/2131181466633576903",
+          "views": 22,
+          "likes": 1
         }
       ]
     },
